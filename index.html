@@ -1,366 +1,510 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-<!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> --->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <meta charset="utf-8">
-    <title>Vision and AI Lab</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <link rel="stylesheet" href="./bootstrap.css" media="screen">
-    <link rel="stylesheet" href="../assets/css/bootswatch.min.css">
-    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!--[if lt IE 9]>
-      <script src="../bower_components/html5shiv/dist/html5shiv.js"></script>
-      <script src="../bower_components/respond/dest/respond.min.js"></script>
-    <![endif]-->
-    <script>
-
-     var _gaq = _gaq || [];
-      _gaq.push(['_setAccount', 'UA-23019901-1']);
-      _gaq.push(['_setDomainName', "bootswatch.com"]);
-        _gaq.push(['_setAllowLinker', true]);
-      _gaq.push(['_trackPageview']);
-
-     (function() {
-       var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-       ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-       var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-     })();
-
-    </script>
-<style>
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif, Lexend;
-}
-
-.topnav {
-  overflow: hidden;
-  background-color: #333;
-}
-
-.topnav a {
-  float: left;
-  display: block;
-  color: #f2f2f2;
-  text-align: center;
-  padding: 14px 16px;
-  text-decoration: none;
-  font-size: 17px;
-}
-
-.topnav a:hover {
-  background-color: #ddd;
-  color: black;
-}
-
-.topnav a.active {
-  background-color: #800000;
-  color: white;
-}
-
-.topnav .icon {
-  display: none;
-}
-
-@media screen and (max-width: 600px) {
-  .topnav a:not(:first-child) {display: none;}
-  .topnav a.icon {
-    float: right;
-    display: block;
-  }
-}
-
-@media screen and (max-width: 600px) {
-  .topnav.responsive {position: relative;}
-  .topnav.responsive .icon {
-    position: absolute;
-    right: 0;
-    top: 0;
-  }
-  .topnav.responsive a {
-    float: none;
-    display: block;
-    text-align: left;
-  }
-}
-</style>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vision and AI Lab (VAL) — IISc Bangalore</title>
+  <meta name="description" content="Vision and AI Lab (VAL), Department of Computational and Data Sciences, Indian Institute of Science (IISc), Bangalore. Led by Prof. R. Venkatesh Babu.">
+  <link rel="canonical" href="https://val.cds.iisc.ac.in/">
+  <meta property="og:title" content="Vision and AI Lab (VAL) — IISc Bangalore">
+  <meta property="og:description" content="Advancing computer vision, generative modeling, 3D reconstruction, and trustworthy AI at the Indian Institute of Science, Bangalore.">
+  <meta property="og:url" content="https://val.cds.iisc.ac.in/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://val.cds.iisc.ac.in/images/groups/group_2024.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/val_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<div class="topnav" id="myTopnav">
-  <img src="VAL_Logo2.png" height="48px" id=logo alt="Logo image" style="margin-left: 10px;" />
-  <a href="./index.html" class="active">Home</a>
-  <a href="./people.html">People</a>
-  <a href="./research.html">Research</a>
-  <a href="./publications.html">Publications</a>
-  <a href="./contact.html">Contact</a>
-  <a href="./openings.html">Openings</a>
-  <a href="./press.html">Press Coverage</a>
-  <a href="./prospective.html">Prospective Students</a>
-  <a href="./funding.html">Funding</a>
-  <a href="javascript:void(0);" class="icon" onclick="myFunction()">
-    <i class="fa fa-bars"></i>
-  </a>
-</div>
-	
-<script>
-function myFunction() {
-  var x = document.getElementById("myTopnav");
-  if (x.className === "topnav") {
-    x.className += " responsive";
-  } else {
-    x.className = "topnav";
-  }
-}
-</script>		
-<div class="container">
-      <div class="page-header" id="banner">
-        <div class="row">
-          <div>
-	      <link href='https://fonts.googleapis.com/css?family=Lexend' rel='stylesheet'>
-	      <h1 style="font-family:Lexend;font-size: 48px;"> <span style="color:dimgray;"><b> Vision & </b> </span> <span style="color:maroon;"> <b>AI</b></span> <span style="color:dimgray;"> <b>Lab (VAL)</b></span>   
-              <a href="https://twitter.com/val_iisc?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-show-count="false">Follow @val_iisc</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-	      <div id="idLinkedInIcon" onclick="window.open('https://www.linkedin.com/company/video-analytics-lab/');" style="background-color:rgb(0, 102, 170);border-radius:6px;color:white;cursor:pointer;display:inline-block;font:bold 25px Arial, Helvetica, sans-serif;height:30px;margin-top:1px;text-align:center;width:30px;">in</div>    
-	      <a href="https://www.youtube.com/@VAL_IISc" class="fa fa-youtube"></a>
-		    
-	     <ul> 
-            </h1>
-            <p class="lead"><a href="http://cds.iisc.ac.in"> Department of Computational and Data Sciences</a>, <a href="http://www.iisc.ac.in/">Indian Institute of Science, Bangalore, INDIA</a></p>
-          </div>          
-	  <div align=center>
-	  <img width=300 src="VAL_Logo2.png"></img>
-	  </div>
-	<p>	        
-	<!--	<br> <p style="color:red;font-size:30px"> Prospective research students interested in joining the Vision and AI Lab (VAL) are encouraged to fill out this  <a href="https://docs.google.com/forms/d/e/1FAIpQLScCBHi9v-2Xbgf_sqOgmWlzJdgpr4B1fYc8ifIFulqKfD0d7Q/viewform?usp=header"> form </a> and submit the application <a href="https://admissions.iisc.ac.in/"> here </a></b></p></br> -->
-	    <p>
-            <b> A Cool Podcast on VAL (by NotebookLM) </b> 
-	    </p>
-        	<audio controls>
-  			<source src="Vision%20and%20AI%20Lab_%20Achievements%20and%20News%20(1).wav" type="audio/wav">
-		Your browser does not support the audio element.
-		</audio>
-	   
-	    <br><a href="https://csrankings.org/#/index?all&in"><img width="70%" height="25%" src="CSRanking_2026.png"></a>
-		<br><i><b>We are honored to be recognized as the top AI research lab in India by <a href="https://csrankings.org/#/fromyear/2014/toyear/2024/index?ai&vision&mlmining&nlp&inforet&in"> CSRankings.org!</a>. This achievement reflects years of dedicated research and innovation. Thanks to our brilliant students, research collaborators, and team members for their unwavering commitment and contributions. </b></i>
-		
-         <br><img width="30%" height="10%" src="VAL100_Web.png">
-			
-	  <h2> News </h2>
+<body>
 
-		<ul>
-			<p class="lead">
-			<li> [Dec. 7, 2026] We have 2 papers accepted to AAAI 2027. Congrats to Badri, Mohana, Abhipsa, Srihari, Ankit, and Maya! </li>
-			<li> [Sep. 25, 2026] We have 3 papers accepted to NeurIPS 2026. Congrats to Priyam, Pradhaan, Varun, Rishubh, Aditya, Naveen, Shivam and Omkar! </li>	
-			<li> [Sep. 16, 2026] Congratulations, Badrinath and Danish, on winning the Qualcomm Innovation Fellowship India (QIF) 2026!  </li>
-			<li> [Sep. 16, 2026] Prof. Venkatesh will serve as Lead AC and Priyam Dey will serve as AC for CVPR 2027. </li>
-			<li> [Sep. 12, 2026] Prof. R. Venkatesh Babu has been elected as a Fellow of the National Academy of Sciences India (NASI).</li>	
-			<li> [Jun. 18, 2026] We have 3 papers accepted to ECCV 2026. Congrats to Badri, Rishubh, Ankit, Pradhaan, Srihari, Sreehari, Kunal, Pranav, and Abhijnya! </li>
-			<li> [Jun. 17, 2026] Congrats, Priyam, for receiving the prestigious <b> Adobe India AI Research Fellowship! </b> </li>
-			<li> [Jun. 5, 2026] 𝗥𝗲𝘁𝗵𝗶𝗻𝗸𝗶𝗻𝗴 𝗗𝗮𝘁𝗮𝘀𝗲𝘁 𝗗𝗶𝘀𝘁𝗶𝗹𝗹𝗮𝘁𝗶𝗼𝗻: 𝗛𝗮𝗿𝗱 𝗧𝗿𝘂𝘁𝗵𝘀 𝗮𝗯𝗼𝘂𝘁 𝗦𝗼𝗳𝘁 𝗟𝗮𝗯𝗲𝗹𝘀 has been selected as a <b> 𝗕𝗲𝘀𝘁 𝗣𝗮𝗽𝗲𝗿 𝗙𝗶𝗻𝗮𝗹𝗶𝘀𝘁 𝗮𝘁 𝗖𝗩𝗣𝗥 𝟮𝟬𝟮𝟲! </b> (Top 15 papers among ~4K accepted papers!) </li>
-			<li> [Apr. 9, 2026] Rethinking Dataset Distillation (CVPR'26) paper will be presented as an <b>Oral</b> paper and Turbo-GS (CVPR'26) will be presented as a <b>Highlight</b> paper </li>
-			<li> [Feb. 27, 2026] Prof. Venkatesh is awarded <i> Prof. Rustum Choksi Award for Excellence in Research in Engineering </i> for 2025.</li>
-			<li> [Feb. 21, 2026] We have 5 papers (4 main and 1 findings) accepted in CVPR 2026, Congrats Priyam, Rishubh, Ankit, Vaibhav, Varun, Aditya, Srinath, Sunny, Shivam and Pradhaan! </li>
-			<li> [Jan 26, 2026] We have a paper accepted in ICLR 2026. Congrats Abhipsa, Mohana and Shashank! </li>
-			<li> [Dec. 20, 2025] Congrats Dr. Harsh Rangwani for winning the prestigious IKDD Doctoral Dissertation Award in Data Science 2025! We are incredibly proud to celebrate a 𝐡𝐚𝐭-𝐭𝐫𝐢𝐜𝐤 of successes for VAL:🔹2025: Harsh (Winner)🔹2024: Sravanti (Winner)🔹2023: Jogendra (Runner-Up) </li>
-		    <li> [Dec. 19, 2025] Prof. Venkatesh will be serving as Area Chair for ICML'26 and ECCV'26. </li>
-			<li> [Nov. 8, 2025] We have two papers accepted at AAAI 2026. Congrats Abhipsa, Ankit, Aviral, Srinath, Jaswanth, and Abhijnya! </li>
-			<li> [Sep. 29, 2025] Prof. Venkatesh Babu has been recognized in Stanford/Elsevier Top 2% Scientists <a href="Top2per_certificate_2025.pdf"> List </a> 2025 [sixth consecutive year] </li>
-			<li> [Sep. 24, 2025] Prof. Venkatesh delivered a keynote talk at DAGM German Conference on Pattern Recognition (GCPR), Freiburg. </li>
-			<li> [Sep. 2, 2025] Prof. R. Venkatesh Babu has been elected as a Fellow of the Indian National Academy of Engineering (INAE).</li>
-			<li> [Aug. 16, 2025] Prof. Venkatesh will be serving as Area Chair for ICLR'26 and Lead AC for CVPR'26. </li>
-			<li> [Aug. 14, 2025] Congrats, Badrinath, for being selected as a TCS Research Scholar! </li>
-			<li> [Aug. 8, 2025] Congrats, Badrinath, for winning the Qualcomm Innovation Fellowship India (QIF) award!  </li>	
-			<li> [June 25, 2025] We have a paper accepted in ICCV 2025, Congrats Rishubh and Sachidanand! </li>
-			<li> [May 1, 2025] We have a paper accepted in ICML 2025 as Spotlight presentation. Congrats Harikrishna! </li>
-			<li> [Feb. 27, 2025] We have 4 papers accepted in CVPR 2025, Congrats Rishubh, Ankit, Harsh, Vaibhav, Sachidanand, Manan, Srinjay, Sarthak and Jogendra! </li>
-			<li> [Feb. 12, 2025] Prof. Venkatesh Babu named as 2024 <a href="https://www.acm.org/media-center/2025/february/distinguished-members-2024">ACM Distinguished Member.</a></li>
-			<li> [Jan. 21, 2025] Prof. Venkatesh Babu has been recognized in <a href="https://topresearcherslist.com/Home/Profile?AuthFull=Babu,%20R.%20Venkatesh&FirstYear=2001"> Stanford/Elsevier Top 2% Scientists List 2024. </a> </li>
-			<li> [Jan. 17, 2025] Harsh defended his thesis today. Congrats, Dr. Harsh!</li>
-			<li> [Dec. 22, 2024] Congrats Dr. Sravanti for winning the prestigious IKDD Doctoral Dissertation Award in Data Science 2024! </li>
-			<li> [Dec. 16, 2024] Prof. Venkatesh will be serving as Area Chair for ICCV'25 and ICML'25 </li>
-			<li> [Dec. 15, 2024] Congrats Dr. Jogendra! and Dr. Sravanti! for winning the prestigious IUPRAI-Doctoral Dissertation Award for 2023 and 2024 at ICVGIP 2024. </li>
-			<li> [Nov. 16, 2024] Prof. Venkatesh Babu joins the editorial board of TMLR. </li>
-			<li> [Sep. 25,2024] We have a paper accepted in NeurIPS 2024 regular track. Congrats Abhipsa and Saswat!</li>
-			<li> [Sep. 5, 2024] Our First TMLR paper accepted, Congrats Sravanti and Priyam! </li>
-			<li> [Aug. 12, 2024] Sravanti defended her thesis today. Congrats Dr. Sravanti!</li>
-			<li> [Aug. 12, 2024] Rishubh Parihar has been awarded Prof. Satish Dhawan Research Award 2024. Congrats Rishubh!</li>
-			<li> [Aug. 8, 2024] Prof. Venkatesh will be serving as Area Chair for ICLR'25. </li>
-			<li> [Jul. 22, 2024] Congrats Abhipsa, for winning the Qualcomm Innovation Fellowship India (QIF) award!  </li>
-			<li> [Jul. 1, 2024] We have two papers accepted in ECCV 2024, Congrats Rishubh, Sachidanand, Harsh Gupta, Sabariswaran and, Tejan! </li>
-			<li> [Jun 10, 2024] Prof. Venkatesh Babu joins the editorial board of IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) </li>
-			<li> [Feb. 30, 2024] Harsh Rangwani is selected for CVPR 2024 Doctoral Consortium, Congrats Harsh! </li>
-			<li> [Feb. 27, 2024] We have 3 papers accepted in CVPR 2024, Congrats Sravanti, Harsh, Rishubh, Abhipsa, Ashish, Abhijnya, Saswat, Mayank, Pradipto, Lakshay, and Jogendra! </li>
-			<li> [Jan. 17, 2024] Prof. Venkatesh will be serving as Area Chair for ECCV'24. </li>
-			<li> [Jan. 16,2024] Grateful to be recognized as top cited chapter author by Springer Nature </li>
-			<img width="10%" height="10%" src="springer_top_author1.jpg">
-			<li> [Jan. 16,2024] We have a paper accepted in ICLR 2024 as a Spotlight presentation (top 5% paper). Congrats, Harsh, Shrinivas and Kunal!</li>
-			<li> [Jan. 6, 2024] Congrats Dr. Jogendra for receiving the 2023 IKDD Doctoral Dissertation In Data Science Award - Runner up at CODS-COMADS 2024! </li>
-			<li> [Jan. 1, 2024] Prof. Venkatesh elevated to AAAI Senior Member.  				
-			<li> [Dec. 30, 2023] Congrats Jogendra for receiving ACM India 2023 Doctoral Dissertation Award - Honorable Mention award. <a href="https://awards.acm.org/india-doctoral-dissertation">[Link]</a> </li>
-			<li> [Aug. 15, 2023] Prof. Venkatesh will be serving as Area Chair for ICLR'24. </li>
-			<li> [Jul. 14, 2023] We have 3 papers accepted in ICCV 2023, Congrats Abhipsa, Ankit, Sunandini, Ashish, Srinath, Harsh, Rishubh, Suvaansh, Akshay, and Jogendra! </li>
-			<li> [Jul. 12, 2023] Prof. Venkatesh will be serving as Associate Editor for IEEE Trans. Image Processing (TIP) journal. </li>
-			<li> [Jun. 20, 2023] Prof. Venkatesh will be serving as Area Chair for CVPR'24. </li>
-			<li> [May. 19, 2023] Prof. Venkatesh will be serving as Area Chair for AAAI'24. </li>
-			<li> [Apr. 4, 2023] Rishubh Parihar won the Best Presentation Award in the Visual Analytics track in the 14th EECS Symposium, 2023. Congrats, Rishubh! </li>
-			<li> [Mar. 8, 2023] Will be serving as Area Chair for NeurIPS'23. </li>
-			<li> [Feb. 27, 2023] We have 3 papers accepted in CVPR 2023, Congrats Abhipsa, Sravanti, Harsh, Tejan, Samyak, Lavish, Kartik, Priyam, and Pawan! </li>
-			<li> [Jan. 21,2023] We have a paper accepted in ICLR 2023. Congrats Sravanti and Anshul! (This is a joint work with Google Research India.)</li>
-			<li> [Dec. 13,2022] Will be serving as Area Chair for ICCV'23. </li>
-			<li> [Oct. 18,2022] Will be serving as Area Chair for CVPR'23 and AISTATS'23. </li>
-			<li> [Oct. 9, 2022] Congrats Harsh and Rishubh! for receiving Pratiksha trust travel grant for presenting the papers at ECCV and ACMMM.
-			<li> [Sep 15, 2022] We have 4 papers accepted in NeurIPS 2022, Congrats Jogendra, Sravanti, Harsh, Samyak, Srinivas, Mayank, Suvaansh, Akshay, Sumukh, and Hiran! </li>
-			<li> [Jul 4, 2022] We have 6 papers accepted in ECCV 2022, Congrats Deepak, Jogendra, Sravanti, Harsh, Tejan, Rishubh, Suvaansh, Akshay, Samyak, Gaurang, Hiran, Naman, Susmit, Abhinav, Jimmy, Kaushal and Priyam! </li>
-			<li> [Jun 30, 2022] We have a paper accepted in ACMMM 2022, Congrats Rishubh, Ankit and Tejan! </li>
-			<li> [May 15, 2022] We have 2 papers accepted in ICML 2022, Congrats Jogendra, Harsh, Akshay, Suvaansh, Sumukh, Mayank, Arihant, Deepesh and Shreyas! </li>
-			<li> [May 14, 2022] Will be serving as Area Chair for ACML 2022. </li>
-			<li> [May 10, 2022] Jogendra will be presenting his work on Self-supervised Frameworks for 3D Human Pose Estimation as part of NAVER LABS Europe seminar series on May 12. <a href="https://europe.naverlabs.com/research/seminars/self-supervised-frameworks-for-3d-human-pose-estimation/">More details</a> </li>
-			<li> [Apr. 13, 2022] Jogendra bags best presentation award at EECS Research Students' Symposium 2022 in Visual Analytics cluster. Congratulations Jogendra! </li>
-			<li> [Mar. 11, 2022] Prof. R. Venkatesh Babu conferred with Prof. Satish Dhawan Young Engineers State Award 2019 <a href="https://cds.iisc.ac.in/news/prof-r-venkatesh-babu-conferred-with-prof-satish-dhawan-young-engineers-state-award-2019/">[Details]</a> </li>
-			<li> [Mar. 2, 2022] We have 2 papers accepted in CVPR 2022, Congrats Jogendra, Sunandini, Sravanti, Siddharth and Pradyumna! </li>
-			<li> [Feb. 12, 2022] Sravanti will be delivering a talk on "<a href="https://trustmlresearch.github.io/seminar-talks/index_sravanti_addepalli.html">Efficient and Effective Adversarial Training</a>" at TrustML Young Scientist seminar on 16 Feb. <a href="https://trustmlresearch.github.io/online-seminar-series/2022-Janurary/index.html">More details</a> </li>
-			<li> [Dec. 1, 2021] We have 2 papers accepted in AAAI 2022, Congrats Jogendra, Deepak, Akshay, Suvaansh and Abhinav! </li>
-			<li> [Nov. 24, 2021] Our paper titled "Few-Shot Domain Adaptation for Low Light RAW Image Enhancement" awarded as Best Student Paper - runners-up at BMVC 2021! Congrats Ram, Vishal, and Nihar!
-			<li> [Oct. 27, 2021] Ram successfully defended his PhD thesis today. Congrats Dr. K. Ram Prabhakar! </li>
-			<li> [Oct. 15, 2021] We have 1 paper accepted in BMVC 2021, Congrats Ram, Vishal, and Nihar! </li>	
-			<li> [Oct. 4, 2021] We have 1 paper accepted in WACV 2022, Congrats Tejan, Abhinav, Harsha, and Susmit! </li>	
-			<li> [Sep. 29, 2021] We have 3 papers accepted in NeurIPS 2021, Congrats Jogendra, Rakesh, Gaurang, Sravanti, Siddharth, Arya, Anirudh and Pradyumna! </li>
-			<li> [Sept. 24, 2021] Jogendra awarded with the prestigious <a href="https://research.google/outreach/phd-fellowship/recipients/">Google PhD Fellowship</a>. Congratulations Jogendra!
-			<li> [Aug. 22, 2021] Our paper titled "Self-Gated Memory Recurrent Network for Efficient Scalable HDR Deghosting" is accepted in IEEE Trans. Computational Imaging (TCI). Congrats Ram and Susmit! </li>
-			<li> [Jul. 23, 2021] We have 3 papers accepted in ICCV 2021, including one joint work with CMU and Verisk. Congrats Jogendra, Akshay, Amit, Harsh, Arihant, Sumukh, and Tejan! </li>
-			<li> [Jul. 18, 2021] Will be serving as Area Chair for AAAI 2022. </li>
-			<li> [June 25, 2021] Congrats Sravanti for receiving Qualcomm Innovation Fellowship India (QIF) award!  </li>
-			<li> [May. 20, 2021] 3 VAL members (Sravanti, Konda Reddy and Venkatesh Babu) recognized as outstanding reviewers by CVPR-21. <a href="http://cvpr2021.thecvf.com/node/184">[Link]</a></li>	
-			<li> [May 13, 2021] We have a paper accepted in UAI 2021. Congrats Harsh and Konda Reddy! </li>
-			<li> [Apr. 29,2021] Will be serving as Area Chair for CVPR 2022. </li>
-			<li> [Apr. 15,2021] Deepak successfully defended his PhD thesis today. Congrats Dr. Deepak Babu Sam! </li>
-			<li> [Mar. 19, 2021] Recognized as outstanding reviewer for ICLR-2021. Thanks to VAL members helped in reviewing. </li>
-			<li> [Mar. 1, 2021] We have a paper accepted in CVPR 2021. Congrats Ram, Gowtham and Susmit! </li>
-			<li> [Feb. 19, 2021] Congrats Navaneet for receiving the NetApp Medal for Best MTech (Res) thesis, 2020. </li>
-			<li> [Dec. 20,2020] Congrats Konda Reddy! for winning the prestigious <a href="http://www.iitj.ac.in/icvgip20-21/2020/awards.php">IUPRAI-Doctoral Dissertation Award</a> for 2018-19 at ICVGIP 2020. </li>
-			<li> [Nov. 26,2020] Grateful for SERB Science and Technology Award for Research <a href="https://twitter.com/iiscbangalore/status/1332282041023426562">(SERB-STAR)</a> in recognition of our research contributions. </li>
-			<li> [Sep. 25,2020] We have two papers accepted in NeurIPS-2020. Congrats Gaurang, Sravanti, Arya, Naveen, Jogendra, Ambareesh and Durgesh! </li>
-                        <li> [Sep. 14,2020] Congrats Sravanti! for receiving <a href="https://ai.googleblog.com/2020/10/announcing-2020-google-phd-fellows.html">Google PhD Fellowship</a> in Machine Learning, 2020 </li>
-                        <li> [Aug. 5,2020] Thankful to Verisk for the AI Faculty Research Award 2020 </li>
-                        <li> [Jul. 21,2020] Congrats Reddy! for receiving the Best Doctoral Dissertation Award at SPCOM 2020 </li>
-			<li> [Jul. 3,2020] Our joint work with <a href="https://engineering.jhu.edu/vpatel36/">JHU-VIU lab</a> on crowd counting accepted at ECCV 2020. </li>
-			<li> [Jul. 3,2020] We have a total of 5 papers accepted in ECCV-2020. Congrats Ram, Jogendra, Deepak, Rakesh, Naveen, Ambareesh, Govind, Rahul, Susmit, Durgesh and Balraj! </li>
-			<li> [Jun. 29,2020] Vivek successfully defended his Masters thesis today. Congrats Vivek! </li>
-			<li> [Jun. 28,2020] Congrats Jogendra for receiving Qualcomm Innovation Fellowship India (QIF) award!  </li>
-			<li> [Apr. 30,2020] Our lab received an unrestricted gift from Google in support of excellent research in academia. Congrats to all lab members! </li>
-			<li> [Apr. 22,2020] Navaneet successfully defended his Masters thesis today. Congrats Navaneet! </li>
-                        <li> [Feb.25,2020] Congrats Ravi! for receiving  Sir Vithal N Chandavarkar Memorial Medal for  Ph.D Thesis. </li>
-			<li> [Feb. 24,2020] We have a total of 6 papers accepted in CVPR-2020. Congrats Jogendra, Vivek, Sravanti, Navaneet, Ansu, Naveen, Siddharth, Rakesh, Ambareesh, Rahul, Arya, Gaurang and Shashank! </li>
-			<li> [Feb. 10,2020] Our paper titled "Locate, Size and Count: Accurately Resolving People in Dense Crowds via Detection" is accepted in IEEE Trans. Pattern Analysis and Machine Intelligence (PAMI). Congrats Deepak, Skand, Mukundha and Amogh! </li>
-			<li> [Feb. 6,2020] Press coverage of our recent adversarial attack work (FDA). Click <a href="https://www.deccanherald.com/city/top-bengaluru-stories/city-scientists-develop-method-to-protect-image-recognition-systems-801930.html">here</a> for the report in Deccan Herald.</li>
-                        <li> [Dec. 28,2019] Congrats Sravanti for receiving Pratiksha Travel Grant for presenting paper at AAAI'20. </li>
-			<li> [Dec. 11,2019] We have a total of 5 papers accepted in WACV-2020 (after 2nd round). Congrats Jogendra, Deepak, Surbhi, Himanshu, Priyanka, Rahul, Anirudh, Skand, Mukunda, Jay and Gaurav! </li>
-                        <li> [Nov. 29,2019] Congrats Jogendra! for receiving Google Travel Grant for presenting paper at AAAI'20. </li>
-			<li> [Nov. 12, 2019] Our paper titled "Operator-in-the-Loop Deep Sequential Multi-camera Feature Fusion for Person Re-identification" is accepted in IEEE Trans. Information Forensics and Security. Congrats Navaneet, Ravi and Shashank! </li>
-			<li> [Nov. 11,2019] We have 2 papers accepted in AAAI-2020. Congrats Jogendra, Sravanti, Siddharth, Gaurav, Rahul and Rakesh! </li>
-			<li> [Sep. 17,2019] We have 3 papers accepted in WACV-2020. Congrats Jogendra, Deepak, Surbhi, Himanshu, Priyanka, Rahul, Anirudh, Skand and  Mukunda! </li>
-                        <li> [Aug. 8,2019] Congrats Jogendra! for receiving Google Travel Grant for attending ICCV'19. </li>
-			<li> [Jul. 23,2019] We have 3 papers accepted in ICCV-2019. Congrats Jogendra, Aditya, Vivek, Maharshi, Nishank and Dakshit! </li>
-			<li> [Apr. 22,2019] We have a paper accepted in ICML-2019. Congrats Gaurav, Reddy and Vaisakh! </li>
-			<li> [Feb. 14,2019] Konda Reddy Mopuri successfully defended his PhD thesis today. Congrats Dr. Konda Reddy! </li>
-                        <li> [Jan. 15,2019] Congrats Jogendra! for receiving Wipro PhD fellowship. </li>
-                        <li> [Dec. 20,2018] Congrats Ravi! for receiving IUPRAI-Doctoral Dissertation Award for 2017-18 at ICVGIP 2018. </li>
-                        <li> [Dec. 11,2018] Congrats Deepak! for receiving Google Travel grant for attending AAAI'19. </li>
-			<li> [Nov. 30,2018] Press coverage of our deep model for social (pictionary) game. Click <a href="https://timesofindia.indiatimes.com/home/science/social-games-new-ai-model-to-aid-future-robots-fit-in-our-settings/articleshowprint/66882227.cms">here</a> for the news report in The Times of India.</li>
-			<li> [Nov. 01,2018] We have 3 papers accepted in AAAI-2019. Congrats Navaneet, Priyanka, Deepak,  Jogendra and Maharshi! </li>
-			<li> [Oct. 29, 2018] Our paper titled "CNN Fixations: An unraveling approach to visualize the discriminative image regions" is accepted in IEEE Trans. Image Processing (TIP). Congrats Reddy and Utsav! </li>
-			<li> [Oct. 17,2018] Our paper titled "Pictionary-style word-guessing on hand-drawn object sketches: dataset, analysis and deep network models" is accepted in IEEE Trans. Pattern Analysis and Machine Intelligence (PAMI). Congrats Ravi, Shiv and Trisha! </li>
-			<li> [Oct. 05,2018] Press coverage of our work on adversarial attack on deep neural nets. Click <a href="https://economictimes.indiatimes.com/tech/hardware/artificial-intelligence-driven-machines-can-be-fooled/articleshow/66080911.cms">here</a> for the news report in The Economic Times.</li>
-                        <li> [Sep. 9,2018] VAL team (Haque, Shivang and Venkatesh Babu) won the 3DRMS Challenge for Synthetic Data (Cat A/B) held at ECCV 2018 workshops. Congrats Haque and Shivang! Click <a href="http://trimbot2020.webhosting.rug.nl/events/3drms/challenge/">here </a>for more details.</li>
-                        <li> [Aug. 9,2018] Congrats Vivek! for receiving Pratiksha Travel fellowship for attending ECCV'18. </li>
-			<li> [July 20,2018] Ravi Kiran successfully defended his PhD thesis today. Congrats Dr. Ravi! </li>
-			<li> [July 18,2018] Our paper titled "Learning Representations with Strong Supervision for Image Search" received the <b>BEST</b> paper award at SPCOM-2018. Congrats Reddy and Vishal! </li>
-			<li> [July 13,2018] Our paper titled "Generalizable Data-free Objective for Crafting Universal Adversarial Perturbations" is accepted in IEEE Trans. Pattern Analysis and Machine Intelligence (PAMI). Congrats Reddy and Aditya! </li>
-			<li> [July 3,2018] We have 2 papers accepted in ECCV-2018. Congrats Reddy, Phani and Vivek! </li>
-			<li> [July 2,2018] We have a paper accepted in BMVC-2018. Congrats Navaneet, Priyanka and Mayank! </li>
-			<li> [July 1,2018] We have a paper accepted in ACMMM-2018. Congrats Jogendra, Aditya and Rahul! </li>
-                        <li> [Apr. 11,2018] Congrats Reddy! for receiving prestigious D Nagarajachar Travel Grant for attending CVPR'18. </li>
-			<li> [Apr 11,2018] We have 2 papers accepted in SPCOM-2018. Congrats Reddy, Vishal, Suraj and Akshay! </li>
-                        <li> [Apr. 6,2018] Congrats Deepak! for receiving Microsoft Research Travel Grant for attending CVPR'18. </li>
-                        <li> [March 21,2018] Congrats Jogendra! for receiving Google Travel Grant for attending CVPR'18. </li>
-			<li> [February 19,2018] We have 3 papers accepted in CVPR-2018. Congrats Reddy, Jogendra, Deepak, Utsav, Utkarsh, Phani, Anuj and Neeraj! </li>
-			<li> [Feb. 14,2018] Kruthiventi Srinivas (alumni, M.Sc (Engg)) has been awarded the Subramanian Rajalakshmi Medal for the best M.Sc (Engg) thesis for the year 2016-17. Congrats Srinivas! </li>
-			<li> [Dec. 7,2017] Congrats Ravi and Deepak for receiving  Micorsoft Research India Travel Grant to present their work at AAAI'18, to be held at New Orleans, Louisiana, USA. </li>
-			<li> [Nov. 7,2017] 2 papers accepted at AAAI'18, Congrats Ravi, Shiv, Trisha and Deepak! </li>
-			<li> [Oct. 25,2017] 2 papers accepted at NCVPRIPG'17, Congrats Avishek! </li>
-			<li> [Sept. 3,2017] Press Coverage of our CVPR'17 work on Crowd counting. Click <a href="http://www.deccanchronicle.com/decaf/030917/tech-that-size-up-a-crowd-the-neural-way.html">here </a>for the news report. </li>
-                        <li> [August 18,2017] Congrats Konda Reddy Mopuri! for receiving Pratiksha Travel Grant to present his <a href="https://arxiv.org/abs/1707.05572">paper</a>  at BMVC'17, going to be held at the Imperial College, London, UK. </li>
-                        <li> [August 16,2017] Congrats Ram Prabhakar! for receiving Micorsoft Research India Travel Grant to present his work at ICCV'17, to be held at Venice, Italy. </li>
-			<li> [July 24,2017] Press Coverage of our work on Vehicle counting. Click <a href="https://factordaily.com/tracount-iisc-traffic-vehicle-counting-india/">here </a>for the news report. </li>
-			<li> [July 17,2017] Paper by Ram Prabhakar, Sai Srikar accepted at ICCV-2017. </li>
-			<li> [July 2,2017] Paper by Ravi Kiran, Sahil, Isht and Abhijat accepted at ACMMM-2017. </li>
-			<li> [July 1,2017] Paper by Konda Reddy Mopuri and Utsav Garg accepted at BMVC-2017. </li>
-                        <li> [June 20,2017] Congrats Deepak! for receiving Pratiksha Travel Grant for presenting paper at CVPR'17. </li>
-			<li> [May 15,2017] Paper by Srinivas and K. Ayush accepted for publication in the IEEE Transactions on Image Processing (TIP) journal. </li>
-                        <li> [May 14,2017] Paper by Suraj Srinivas and Akshay Varun accepted for presentation at Embedded Vision CVPR Workshop-2017. </li>
-                        <li> [May 11,2017] Paper by Nithish  accepted for presentation at NTIRE CVPR Workshop-2017. </li>
-                        <li> [March 15,2017] Congrats Ravi! for receiving Google Travel Support for presenting paper at CVPR'17. </li>
+<!-- =====================================================================
+     HOW TO EDIT THIS SITE
+     data/news.js               news and press coverage
+     data/publications.js       recent papers (always visible)
+     data/publications-more.js  earlier papers and journals ("More publications")
+     data/people.js             students, staff, interns and alumni
+     data/site.js               group photos, venue scorecard, topic cloud, sponsors
+     index.html (this file)     all other text
+     css/style.css              colours, fonts and layout
+     original/                  the previous website, unchanged
+     ===================================================================== -->
 
-			<li> [February 28,2017] Paper by Konda Reddy Mopuri and Vishal Athreya accepted for <b>oral</b> presentation at ICME-2017. </li>
-			<li> [February 28,2017] Paper by Akshay Varun and Suraj Srinivas accepted for <b>oral</b> presentation at ICME-2017. </li>
-			<li> [February 27,2017] Paper by Shiv Surya and Deepak Babu Sam accepted at CVPR-2017. </li>
-			<li> [February 27,2017] Paper by Ravi Kiran Sarvadevabhatla and Gurumurthy Swaminathan accepted at CVPR-2017. </li>
-			<li> [February 17,2017] Paper by Sovan Biswas accepted for publication at Neurocomputing journal. </li>
-			<li> [February 13,2017] Paper by Ravi Kiran Sarvadevabhatla accepted for publication in the IEEE Transactions on Image Processing (TIP) journal. </li>
-			<li> [February 4,2017] Book on <a href="https://www.elsevier.com/books/deep-learning-for-medical-image-analysis/zhou/978-0-12-810408-8">Deep Learning for Medical Image Analysis</a>, containing a co-authored invited chapter, has been published by Elsevier. </li> 
-			<img width="20%" height="20%" src="dl-medical.png">
-                        <li> [October 10,2016] A total of 6 papers by Ravi Kiran Sarvadevabhatla, Shiv Surya , Jogendra Nath Kundu, Lokesh Boominathan, Suraj Srinivas and Konda Reddy Mopuri have been accepted for presentation at <a href="http://www.iitg.ernet.in/icvgip2016">ICVGIP 2016</a>, Guwahati, India </li>
-			<li> [September 18,2016] Press coverage of our work on crowd counting. Click <a href="http://www.deccanherald.com/content/571020/iisc-develops-model-predict-headcount.html">here</a> for the news report in Deccan Herald.</li>
-			<li> [August 15,2016] Paper by Ravi Kiran Sarvadevabhatla and Shanthakumar Venkatraman (IIT-H) accepted at ACCV 2016, Taipei, Taiwan.</li>
-			<li> [July 15,2016] Paper by Suraj Srinivas accepted at BMVC 2016, York, UK.</li>
-			<li> [June 27,2016] Our deep-learning model for predicting eye fixations -- DeepFix -- has been declared the winner of the LSUN 2016 Saliency Challenge, held in conjunction with CVPR 2016. The model is described in the <a href="http://arxiv.org/pdf/1510.02927.pdf">paper</a> by Kruthiventi Srinivas and Kumar Ayush.</li>
-                        <li> [June 25,2016] A total of 4 papers by Ravi Kiran Sarvadevabhatla, Kruthiventi Srinivas, Shiv Surya , Jogendra Nath Kundu, Lokesh Boominathan have been accepted for presentation at <a href="http://www.acmmm.org/2016/">ACMMM 2016</a>, Amsterdam </li>
-                        <li> [June 20,2016] Ravi Kiran Sarvadevabhatla has been awarded the prestigious <a href="https://www.qualcomm.com/invention/research/university-relations/innovation-fellowship/2016-india">Qualcomm Innovation Fellowship 2016</a>. His one-person-team proposal was one of the 4 proposals selected from 31 proposals across India.</li>
-                        <li> [April 29,2016] Nikita Prabhu has been awarded the best poster award for M.Sc. in EECS Research Students Symposium </li>
-			<li> [March 30,2016] Avinash Ramakanth (alumni,M.Sc (Engg)) has been awarded the Subramanian Rajalakshmi Medal for the best M.Sc (Engg) thesis for the year 2014-15</li>
-			<li> [March 1,2016] Paper by Kruthiventi Srinivas, Jaley Dholakia and Vennela Gudisa accepted at CVPR 2016, Las Vegas, USA.</li>
-			<li> [February 16,2016] Ravi Kiran Sarvadevabhatla has been selected for TCS Ph.D. Fellowship Award, 2016 </li>
-			<li> [January 6-7,2016] Tutorial on Video Analytics and Deep Learning by Prof. Venkatesh Babu, Suraj Srinivas, Ravi Kiran Sarvadevabhatla, Srinivas Kruthiventi, Mopuri Konda Reddy and Nikita Prabhu at MSRIT, Bangalore </li>
-			<li> [December 21,2015] Papers by Ram Prabhakar and Chintak Sheth accepted for presentation at <a href="http://www.icassp2016.org/">IEEE ICASSP 2016</a>, Shanghai, China</li>
-			<li> [December 10,2015] Our survey paper on Deep Convolutional Nets for Vision has been accepted for publication in Frontiers in Robotics and AI.</li>
-			<li> [October 7,2015] <a href="http://val.serc.iisc.ernet.in/expresso/">Expresso</a>, our open-source software for GUI-based design and analysis system for Convolutional Neural Networks, has been accepted for the ICCV 2015 demo track.
-			<li> [August 29,2015] Paper by Nikita Prabhu accepted for poster presentation at <a href="http://pamitc.org/iccv15/">ICCV 2015</a>, Santiago, Chile</li>
-			<li> [August 22,2015] Konda Reddy and Srininvas conducted a interactive workshop on Image Analytics using OpenCV at SKCET, Coimbatore, India.</li>
-			<li> [August 12,2015] Invited talk by Ravi Kiran Sarvadevabhatla and Mopuri Konda Reddy at IIIT-Bangalore </li>
-			<li> [July 15,2015] Paper by R.Venkatesh Babu accepted in the Journal of Applied Soft Computing </li>
-			<li> [July 14,2015] <a href="http://www.bangaloremirror.com/bangalore/others/IIScs-Big-Brother-tech-that-spares-no-traffic-offender/articleshow/48060824.cms">Press coverage</a> of our work on Traffic Flow Analysis   </li> 
-			<li> [July 6,2015] Paper by Ravi Kiran Sarvadevabhatla accepted for oral presentation at <a href="http://www.acmmm.org/2015/">ACMMM 2015</a>, Brisbane, Australia</li>
-			<li> [July 3,2015] Paper by Suraj Srinivas accepted for poster presentation at <a href="http://bmvc2015.swan.ac.uk/">BMVC 2015</a></li>
-			<li> [May 27,2015] Check out <a href="http://val.serc.iisc.ernet.in/expresso">Expresso</a>, a GUI tool created at VAL for designing, training and using deep learning frameworks. </li>
-			<li> [April 30,2015] Papers by Srinivas Kruthiventi and Sai Srivatsa accepted for poster presentation at <a href="http://www.icip2015.org/">IEEE ICIP 2015</a>, Montreal, Canada</li>
-			<li> [April 14,2015] Paper by Mopuri Konda Reddy accepted for poster presentation at DeepVision 2015: workshop to be held in conjunction with IEEE CVPR 2015 (Thanks to Microsoft Research India for travel grant)</li>
-			<li> [April 14,2015] Paper by Kruthiventi Srinivas accepted for oral presentation at GROW 2015: workshop to be held in conjunction with IEEE CVPR 2015 (Thanks to Microsoft Research India for travel grant)</li>
-			</p>
-		</ul>
+<!-- Icons, used as <svg class="icon"><use href="#i-name"/></svg> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="m7 7 10 10M17 7v10H7"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+  <symbol id="i-maximize" viewBox="0 0 24 24"><path d="M15 3h6v6M21 3l-7 7M3 21l7-7M9 21H3v-6"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7ZM14 2v4a2 2 0 0 0 2 2h4M10 9H8M16 13H8M16 17H8"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2ZM5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-9 5.7a1.9 1.9 0 0 1-2 0L2 7"/></symbol>
+  <symbol id="i-x-logo" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
+</svg>
+
+<noscript><p class="noscript">This page needs JavaScript to show publications, people and news. You can also view the <a class="link" href="original/index.html">original site</a>.</p></noscript>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="brand" href="#top" aria-label="Vision and AI Lab home"><img src="images/val_logo.png" alt="VAL — Vision and AI Lab"></a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#people">People</a>
+      <a href="#news">News</a>
+      <a href="#join">Openings</a>
+    </nav>
+    <a class="btn btn-small btn-crimson header-contact" href="#contact">Contact</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#people">People</a>
+    <a href="#news">News</a>
+    <a href="#join">Openings</a>
+    <a class="btn btn-crimson" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- ============================ HERO ============================ -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <div>
+          <p class="dept">Department of Computational and Data Sciences<span class="dot" aria-hidden="true">·</span>IISc Bangalore</p>
+          <h1>Vision and <span>AI</span> Lab</h1>
+          <p class="hero-intro">Led by Prof. R. Venkatesh Babu, the Vision and AI Lab (formerly Video Analytics Lab) investigates computer vision, generative modeling, 3D reconstruction, and robust machine learning—advancing foundational research from the Indian Institute of Science to premier global venues.</p>
         </div>
-      </div>      
-      <footer>
-        <div class="row">
-          <div class="col-lg-12">            
-            <p>Code released under the <a href="https://github.com/thomaspark/bootswatch/blob/gh-pages/LICENSE">MIT License</a>.</p>
-            <p>Based on <a href="http://getbootstrap.com" rel="nofollow">Bootstrap</a>. Icons from <a href="http://fortawesome.github.io/Font-Awesome/" rel="nofollow">Font Awesome</a>. Web fonts from <a href="http://www.google.com/webfonts" rel="nofollow">Google</a>.</p>
-
+        <div>
+          <div class="hero-actions">
+            <a class="btn" href="#publications">Explore Publications <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+            <a class="hero-secondary" href="#join">Prospective Students &amp; Openings</a>
+          </div>
+          <div class="follow">Follow
+            <div class="social">
+              <a href="https://twitter.com/val_iisc" target="_blank" rel="noopener noreferrer" aria-label="Vision and AI Lab on X"><svg class="icon icon-brand" aria-hidden="true"><use href="#i-x-logo"/></svg></a>
+              <a href="https://www.linkedin.com/company/video-analytics-lab/" target="_blank" rel="noopener noreferrer" aria-label="Vision and AI Lab on LinkedIn"><svg class="icon icon-brand" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+              <a href="https://www.youtube.com/@VAL_IISc" target="_blank" rel="noopener noreferrer" aria-label="Vision and AI Lab on YouTube"><svg class="icon icon-brand" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+            </div>
+            <button class="toggle toggle-quiet" type="button" aria-expanded="false" aria-controls="podcast" data-more="Listen: a podcast on VAL" data-less="Hide podcast"><span>Listen: a podcast on VAL</span><svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          </div>
+          <div class="podcast" id="podcast" hidden>
+            <audio controls preload="none" src="files/val-podcast.m4a"></audio>
+            <span>Generated by NotebookLM</span>
           </div>
         </div>
+      </div>
 
-      </footer>
-
-
+      <!-- Photos and topic cloud: data/site.js -->
+      <div class="showcase">
+        <div class="showcase-bar">
+          <div class="tabs tabs-tight" id="showcase-tabs" role="group" aria-label="Showcase view">
+            <button type="button" class="on" data-view="photos" aria-pressed="true">Group Photos (2014–2025)</button>
+            <button type="button" data-view="cloud" aria-pressed="false">Topic &amp; Venue Cloud</button>
+          </div>
+          <button class="view-btn" id="photo-full" type="button"><svg class="icon" aria-hidden="true"><use href="#i-maximize"/></svg>Full view</button>
+        </div>
+        <figure id="view-photos">
+          <div class="photo-frame">
+            <button class="photo-open" id="photo-open" type="button" aria-label="Open group photo in full view"><img id="photo-img" src="images/groups/group_2024.jpg" alt=""></button>
+            <button class="round-btn prev" id="photo-prev" type="button" aria-label="Previous group photo"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+            <button class="round-btn next" id="photo-next" type="button" aria-label="Next group photo"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+          </div>
+          <figcaption class="photo-caption"><span id="photo-caption"></span><div class="years" id="photo-years" role="group" aria-label="Select group photo year"></div></figcaption>
+        </figure>
+        <figure id="view-cloud" hidden>
+          <div class="cloud-frame"><div class="cloud" id="cloud"></div></div>
+          <figcaption class="cloud-caption" id="cloud-caption">Derived from VAL publications archive · Venues in crimson, click any term to filter.</figcaption>
+        </figure>
+      </div>
     </div>
 
+    <dl class="metrics">
+      <div><dt>100*</dt><dd>A* conference papers</dd><dd>2014 – 2026 cumulative record</dd></div>
+      <div><dt>#1</dt><dd>AI research lab in India</dd><dd>CSRankings.org · IISc Bangalore</dd></div>
+      <div><dt>30 / 18 / 13</dt><dd>CVPR · ECCV · NeurIPS</dd><dd>Plus 12 ICCV &amp; 12 AAAI papers</dd></div>
+      <div><dt>3×</dt><dd>IKDD dissertation honors</dd><dd>2023–2025 consecutive hat-trick</dd></div>
+    </dl>
+  </div>
+</section>
 
-    <script src="https://code.jquery.com/jquery-1.10.2.min.js"></script>
-    <script src="../bower_components/bootstrap/dist/js/bootstrap.min.js"></script>
-    <script src="../assets/js/bootswatch.js"></script>
-  <script type="text/javascript">
-/* <![CDATA[ */
-(function(){try{var s,a,i,j,r,c,l=document.getElementsByTagName("a"),t=document.createElement("textarea");for(i=0;l.length-i;i++){try{a=l[i].getAttribute("href");if(a&&a.indexOf("/cdn-cgi/l/email-protection") > -1  && (a.length > 28)){s='';j=27+ 1 + a.indexOf("/cdn-cgi/l/email-protection");if (a.length > j) {r=parseInt(a.substr(j,2),16);for(j+=2;a.length>j&&a.substr(j,1)!='X';j+=2){c=parseInt(a.substr(j,2),16)^r;s+=String.fromCharCode(c);}j+=1;s+=a.substr(j,a.length-j);}t.innerHTML=s.replace(/</g,"&lt;").replace(/>/g,"&gt;");l[i].setAttribute("href","mailto:"+t.value);}}catch(e){}}}catch(e){}})();
-/* ]]> */
-</script>
+<!-- ============================ RECOGNITION ============================ -->
+<section class="section section-stone recognition">
+  <div class="wrap recognition-grid">
+    <div>
+      <p class="eyebrow">National Recognition</p>
+      <h2 class="title">Top AI research lab in India</h2>
+      <p class="lede">Recognized by <a class="link" href="https://csrankings.org/#/fromyear/2014/toyear/2024/index?ai&amp;vision&amp;mlmining&amp;nlp&amp;inforet&amp;in" target="_blank" rel="noopener noreferrer">CSRankings.org<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>, this milestone reflects over a decade of sustained rigor across computer vision, machine learning, and AI—driven by our students, alumni, and global collaborators.</p>
+      <div class="scorecard">
+        <div class="scorecard-head"><span>A* Venue Breakdown (2014–2026)</span><b>Total: 100*</b></div>
+        <div id="scorecard"></div>
+      </div>
+    </div>
+    <div>
+      <div class="exhibit-bar">
+        <div class="exhibit-tabs" id="exhibit-tabs" role="group" aria-label="Lab recognition exhibits">
+          <button type="button" class="on" aria-pressed="true"
+            data-img="images/val_100.png"
+            data-title="VAL Century Scorecard — 100* A* Papers (2014–2026)"
+            data-alt="Vision and AI Lab century scorecard: 100* A* papers from 2014 to 2026 across CVPR, ECCV, NeurIPS, ICCV, AAAI, ACM MM, ICML, and ICLR"
+            data-caption="Official VAL archival poster celebrating 100* A* conference papers (2014–2026).">100* A* Papers Milestone</button>
+          <button type="button" aria-pressed="false" data-padded
+            data-img="images/csranking_2026.png"
+            data-title="CSRankings.org — IISc Bangalore #1 in India (2016–2026)"
+            data-alt="CSRankings.org screenshot showing IISc Bangalore ranked #1 in India for 2016–2026"
+            data-caption="CSRankings.org India institutional snapshot (2016–2026), AI and Computer Vision.">CSRankings 2016–2026</button>
+        </div>
+        <button class="view-btn" id="exhibit-full" type="button"><svg class="icon" aria-hidden="true"><use href="#i-maximize"/></svg>Enlarge</button>
+      </div>
+      <figure class="exhibit">
+        <button class="exhibit-open" id="exhibit-open" type="button" aria-label="Enlarge image"><img id="exhibit-img" src="images/val_100.png" alt="Vision and AI Lab century scorecard: 100* A* papers from 2014 to 2026"></button>
+        <figcaption id="exhibit-caption">Official VAL archival poster celebrating 100* A* conference papers (2014–2026).</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ RESEARCH ============================ -->
+<section class="section" id="research">
+  <div class="wrap">
+    <div class="research-intro">
+      <p class="eyebrow">Research Themes</p>
+      <h2 class="title">Core inquiry across visual generation, geometry, and foundations</h2>
+      <p class="lede">Our work spans controllable synthesis, neural 3D/4D scene reconstruction, and principled analysis of representation learning and safety.</p>
+    </div>
+
+    <!-- data-topic must match a topic used in data/publications.js -->
+    <div class="pillars">
+      <article class="pillar">
+        <div class="pillar-img"><img src="images/research/generative.jpg" alt="Stacked frosted optical glass plates transitioning from granular texture to crisp crystalline planes" loading="lazy"></div>
+        <p class="pillar-caption">Fig. 2 — Progressive denoising and structural control in generative models.</p>
+        <p class="pillar-sub">01. Structure, Physics &amp; Cultural Fairness</p>
+        <h3>Generative Diffusion &amp; Controllable Synthesis</h3>
+        <p class="pillar-text">Building fine-grained spatial, orientation, and continuous editing controls over text-to-image diffusion and flow models—while auditing and mitigating geographical and socioeconomic biases in generated media.</p>
+        <ul>
+          <li>Orientation &amp; Depth-Aware Editing</li>
+          <li>Flow-Model Diversity Guidance</li>
+          <li>Reflection &amp; Physical Realism</li>
+          <li>Geographical &amp; Social Fairness</li>
+        </ul>
+        <button class="toggle" type="button" data-topic="Generative &amp; Diffusion">View related papers <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+      </article>
+      <article class="pillar">
+        <div class="pillar-img"><img src="images/research/spatial-3d.jpg" alt="Classical stone archway and sculpture partially reconstructed into translucent geometric planes" loading="lazy"></div>
+        <p class="pillar-caption">Fig. 3 — Translating physical geometry into structured radiance representations.</p>
+        <p class="pillar-sub">02. Real-Time Radiance Fields &amp; Monocular Geometry</p>
+        <h3>3D Reconstruction, 4D Gaussians &amp; Spatial Vision</h3>
+        <p class="pillar-text">Advancing feed-forward 3D Gaussian Splatting, alias-free 4D dynamic scene representations, neural radiance fields, and geometry-aware 3D editing inside real-world imagery.</p>
+        <ul>
+          <li>Feed-Forward 3D Gaussian Splatting</li>
+          <li>Alias-Free 4D Representations</li>
+          <li>3D Editing in Real Images</li>
+          <li>3D-Aware Object Placement</li>
+        </ul>
+        <button class="toggle" type="button" data-topic="3D &amp; Spatial Vision">View related papers <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+      </article>
+      <article class="pillar">
+        <div class="pillar-img"><img src="images/research/foundation.jpg" alt="Precision optical calibration rings, slate prisms, and crimson glass filter arranged on warm archival paper" loading="lazy"></div>
+        <p class="pillar-caption">Fig. 4 — Calibration, interpretability, and principled representation learning.</p>
+        <p class="pillar-sub">03. Generalization, Efficiency &amp; Model Safety</p>
+        <h3>Foundation Models, Distillation &amp; Trustworthy AI</h3>
+        <p class="pillar-text">Investigating the foundations of dataset distillation, object-centric representations, adversarial robustness, relational physics reasoning in video models, and zero-vector machine learning paradigms.</p>
+        <ul>
+          <li>Dataset Distillation &amp; Soft Labels</li>
+          <li>Object-Centric Representations</li>
+          <li>Video Physics Benchmarks</li>
+          <li>Adversarial &amp; Long-Tail Robustness</li>
+        </ul>
+        <button class="toggle" type="button" data-topic="Foundation &amp; Distillation">View related papers <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+      </article>
+    </div>
+
+    <div class="legacy">
+      <div class="legacy-head"><h3>Foundational &amp; Previous Research Lines</h3><span>Archives from Video Analytics Lab (2010–present)</span></div>
+      <div class="legacy-grid">
+        <div><h4>Feature Representations</h4><p>Multi-modal neural encodings · Deep image representations · CNN fixations · Binary descriptors</p></div>
+        <div><h4>Object &amp; Crowd Understanding</h4><p>Deep object &amp; crowd counting · Freehand sketch synthesis · Vehicle counting &amp; traffic analytics</p></div>
+        <div><h4>Low-Level Vision</h4><p>Computational photography · Image super-resolution · Video object segmentation · SeamSeg</p></div>
+        <div><h4>Emerging &amp; Robust ML</h4><p>Adversarial perturbations · Source-free domain adaptation · Model compression · Gait recognition</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PUBLICATIONS ============================
+     Entries: data/publications.js (recent) and data/publications-more.js -->
+<section class="section section-white" id="publications">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Publications Archive</p>
+        <h2 class="title">Recent publications</h2>
+        <p class="lede">Selected peer-reviewed papers from 2022–2027 across CVPR, NeurIPS, ECCV, ICCV, ICML, ICLR, AAAI, and 3DV. Search and filters cover the full archive, including earlier papers and journals.</p>
+      </div>
+      <p class="count" id="pub-count" aria-live="polite"></p>
+    </div>
+
+    <div class="pub-tools">
+      <div class="tabs tabs-mono" id="pub-years" role="group" aria-label="Filter publications by year"></div>
+      <div class="pub-fields">
+        <div class="search">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="pub-search" type="text" placeholder="Search title or author…" aria-label="Search publications by title or author" autocomplete="off">
+          <button id="pub-clear" type="button" aria-label="Clear search" hidden><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+        </div>
+        <select id="pub-venue" aria-label="Filter by venue"><option value="">All venues</option></select>
+        <select id="pub-topic" aria-label="Filter by research area"><option value="">All research areas</option></select>
+      </div>
+    </div>
+    <div class="filter-note" id="pub-filter" hidden><span id="pub-filter-text"></span><button class="reset" type="button" data-reset>Reset filters</button></div>
+
+    <div id="pub-list"></div>
+    <div class="empty" id="pub-empty" hidden>
+      <p>No matching publications found</p>
+      <p>Try broadening your search term or resetting the venue and year filters.</p>
+      <button class="btn btn-small" type="button" data-reset>Show all publications</button>
+    </div>
+    <div class="pub-more" id="pub-more">
+      <button class="more-btn" id="pub-more-btn" type="button" aria-expanded="false" aria-controls="pub-list"><span>More publications</span><svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PEOPLE ============================
+     Students, staff and alumni: data/people.js -->
+<section class="section" id="people">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">People</p>
+        <h2 class="title">Researchers, scholars, and alumni</h2>
+        <p class="lede">VAL brings together doctoral fellows, graduate researchers, and alumni now leading research groups at Meta Reality Labs, Google DeepMind, Adobe Research, IITs, and universities worldwide.</p>
+      </div>
+      <div class="tabs" id="people-tabs" role="group" aria-label="Lab directory groups">
+        <button type="button" class="on" data-tab="team" aria-pressed="true">Faculty &amp; Ph.D.</button>
+        <button type="button" data-tab="masters" aria-pressed="false">Masters, Staff &amp; Interns</button>
+        <button type="button" data-tab="alumni" aria-pressed="false">Alumni</button>
+      </div>
+    </div>
+
+    <!-- Tab 1: Faculty & Ph.D. -->
+    <div id="tab-team">
+      <article class="convenor">
+        <div class="convenor-photo"><img src="images/people/venkatesh_babu.jpg" alt="Prof. R. Venkatesh Babu" loading="lazy"></div>
+        <div>
+          <p class="eyebrow">Lab Convenor</p>
+          <h3>Prof. R. Venkatesh Babu</h3>
+          <p class="convenor-role">Professor and Chair, Department of Computational and Data Sciences</p>
+          <p class="convenor-bio">R. Venkatesh Babu received his Ph.D. from the Department of Electrical Engineering, Indian Institute of Science, Bangalore. He held postdoctoral positions at NTNU (Norway) and IRISA/INRIA (Rennes, France) through the ERCIM Fellowship, followed by a research fellowship at NTU (Singapore) and industry research before returning to IISc in August 2010. He leads the Vision and AI Lab (formerly Video Analytics Lab), advancing computer vision, machine learning, and multimedia.</p>
+          <div class="honors">
+            <p>Fellow, National Academy of Sciences India (NASI), 2026</p>
+            <p>Prof. Rustum Choksi Award for Excellence in Research in Engineering, 2025</p>
+            <p>Fellow, Indian National Academy of Engineering (INAE), 2025</p>
+            <p>ACM Distinguished Member, 2024</p>
+            <p>Stanford / Elsevier Top 2% Scientists List (2020–2025)</p>
+            <p>SERB Star Award (2020) · Satish Dhawan Young Engineer Award (2019)</p>
+            <p>Senior Member, IEEE &amp; AAAI</p>
+          </div>
+          <div class="convenor-links">
+            <a class="link" href="https://scholar.google.co.in/citations?user=rI4g8uEAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+            <button class="toggle toggle-quiet" type="button" aria-expanded="false" aria-controls="roles" data-more="Editorial &amp; program service roles" data-less="Hide editorial &amp; service roles"><span>Editorial &amp; program service roles</span><svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          </div>
+          <div class="roles" id="roles" hidden>
+            <p>Associate Editor, IEEE TPAMI (2024–Present)</p>
+            <p>Associate Editor, IEEE TIP (2023–Present)</p>
+            <p>Action Editor, TMLR (2024–Present)</p>
+            <p>Associate Editor, Pattern Recognition (2019–Present)</p>
+            <p>Associate Editor, CVIU (2023–Dec. 2024)</p>
+            <p>Lead AC / Area Chair: CVPR (2022–2027), NeurIPS (2023–2026), ICLR (2024–2027), ICML (2025–2026), ECCV (2024/2026), ICCV (2023/2025), AAAI (2022–2027)</p>
+            <p>General Chair: ICVGIP’24, CVIP’24–’25, SPCOM’20 · Program Chair: IndoML-2026, AIML-Systems’23</p>
+          </div>
+        </div>
+      </article>
+      <div class="people-block">
+        <div class="people-head"><h3>Current Ph.D. Scholars</h3><span class="count" id="phd-count"></span></div>
+        <div class="cards" id="phd"></div>
+      </div>
+    </div>
+
+    <!-- Tab 2: Masters, staff, interns -->
+    <div class="columns" id="tab-masters" hidden>
+      <div><h3>M.Tech &amp; B.Tech Students</h3><ul id="masters"></ul></div>
+      <div><h3>Project Assistants &amp; Predocs</h3><ul id="assistants"></ul></div>
+      <div><h3>Research Interns</h3><ul id="interns"></ul></div>
+    </div>
+
+    <!-- Tab 3: Alumni -->
+    <div id="tab-alumni" hidden>
+      <div class="people-block first">
+        <div class="people-head"><h3>Ph.D. Alumni</h3><span class="count" id="phd-alumni-count"></span></div>
+        <div class="cards" id="phd-alumni"></div>
+      </div>
+      <div class="people-block">
+        <div class="people-head"><h3>Selected M.Tech (Res) &amp; M.Sc Alumni</h3></div>
+        <div class="mini-grid" id="masters-alumni"></div>
+      </div>
+      <div class="alumni-more">
+        <button class="more-btn" type="button" aria-expanded="false" aria-controls="alumni-more" data-more="More alumni (M.Tech, project staff and interns)" data-less="Show fewer alumni"><span>More alumni (M.Tech, project staff and interns)</span><svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+        <div id="alumni-more" hidden>
+          <div class="people-block"><div class="people-head"><h3>More M.Tech (Res) &amp; M.Sc Alumni</h3></div><div class="mini-grid" id="masters-alumni-more"></div></div>
+          <div class="people-block"><div class="people-head"><h3>M.Tech Alumni</h3></div><div class="mini-grid" id="mtech-alumni"></div></div>
+          <div class="people-block"><div class="people-head"><h3>Past Project Assistants, Predocs &amp; Others</h3></div><div class="mini-grid" id="past-members"></div></div>
+          <div class="people-block"><div class="people-head"><h3>Past Interns</h3></div><div class="mini-grid" id="past-interns"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ NEWS & PRESS ============================
+     Entries: data/news.js -->
+<section class="section section-white" id="news">
+  <div class="wrap news-grid">
+    <div>
+      <div class="news-head">
+        <div><p class="eyebrow">Lab Chronicle</p><h2 class="title">News &amp; milestones</h2></div>
+        <div class="tabs" id="news-tabs" role="group" aria-label="Filter lab news">
+          <button type="button" class="on" data-cat="all" aria-pressed="true">All Updates</button>
+          <button type="button" data-cat="papers" aria-pressed="false">Papers</button>
+          <button type="button" data-cat="awards" aria-pressed="false">Awards &amp; Honors</button>
+          <button type="button" data-cat="service" aria-pressed="false">Community Service</button>
+        </div>
+      </div>
+      <ol id="news-list"></ol>
+      <div class="more-row"><button class="more-btn" id="news-more" type="button" aria-expanded="false" aria-controls="news-list"><span>More news</span><svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></div>
+    </div>
+    <div class="press" id="press">
+      <div class="news-head"><div><p class="eyebrow">Media &amp; Public Impact</p><h2 class="title">Press coverage</h2></div></div>
+      <ul id="press-list"></ul>
+      <div class="more-row"><button class="more-btn" id="press-more" type="button" aria-expanded="false" aria-controls="press-list"><span>More press coverage</span><svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ JOIN & CONTACT ============================ -->
+<section class="section section-stone join" id="join">
+  <div class="wrap">
+    <div class="join-grid">
+      <div>
+        <p class="eyebrow">Opportunities</p>
+        <h2 class="title">Join the Vision and AI Lab</h2>
+        <div class="join-block">
+          <h3>Ph.D., M.Tech (Research) &amp; Postdoctoral Fellows</h3>
+          <p class="join-text">We invite candidates with strong research aptitude in computer vision and deep learning. To join VAL for Ph.D. or M.Tech (Res), apply directly through the <a class="link" href="https://www.iisc.ac.in/admissions/" target="_blank" rel="noopener noreferrer">IISc Admissions portal</a> selecting CDS or AI as your departmental preference. Applicants with an M.E./M.Tech degree are directly eligible for the research interview without GATE; B.Tech./M.Sc. applicants require a valid GATE or CSIR-UGC-NET score.</p>
+          <p class="join-text">Postdoctoral candidates with strong publication records may apply via the <a class="link" href="https://iisc.ac.in/careers/post-doctoral-fellowship/" target="_blank" rel="noopener noreferrer">IISc Post-Doc Fellowship</a> or ANRF <a class="link" href="https://anrfonline.in/ANRF/npdf" target="_blank" rel="noopener noreferrer">N-PDF</a>.</p>
+        </div>
+        <div class="join-block">
+          <div class="join-row"><h3>Project Assistant Positions</h3><span class="count">8+ months full-time · Rs. 25,000–45,000 / mo</span></div>
+          <p class="join-text">Applications are invited for full-time Project Assistant roles in computer vision and deep learning aimed at top-tier conference publications.</p>
+          <button class="toggle" type="button" aria-expanded="false" aria-controls="quals" data-more="View minimum qualifications" data-less="Hide qualifications"><span>View minimum qualifications</span><svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+          <ul class="quals" id="quals" hidden>
+            <li>Graduating or graduated with B.Tech / M.Tech in Electrical, Electronics, or Computer Science Engineering.</li>
+            <li>Completed coursework in Linear Algebra, Probability, Image Processing, Deep Learning, and Machine Learning.</li>
+            <li>Proficient in Python, C++, PyTorch, and TensorFlow; prior research project experience is prioritized.</li>
+            <li>Initial 8-month appointment, extendable based on performance, with freedom to pursue approved research directions after probation.</li>
+          </ul>
+          <div><a class="btn btn-small" href="https://forms.gle/6pFPmF5ERY11D77t8" target="_blank" rel="noopener noreferrer">Apply Online <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </div>
+      </div>
+
+      <div id="contact">
+        <div class="contact-card">
+          <p class="eyebrow">Contact</p>
+          <h3>Prof. R. Venkatesh Babu</h3>
+          <p class="contact-role">Professor &amp; Chair<br>Department of Computational and Data Sciences (CDS)</p>
+          <div class="contact-lines">
+            <div><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><p>Indian Institute of Science (IISc)<br>Bangalore – 560012, India</p></div>
+            <div><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><p class="mono">Tel: (+91)-80 22932900<br>Fax: (+91)-80 23602648</p></div>
+            <div class="email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><a id="email" href="mailto:venky@iisc.ac.in">venky@iisc.ac.in</a><button class="copy-btn" id="copy-email" type="button" aria-label="Copy email address"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copy</button></div>
+          </div>
+          <div class="contact-foot">
+            <div>
+              <a href="https://twitter.com/val_iisc" target="_blank" rel="noopener noreferrer"><svg class="icon icon-brand" aria-hidden="true"><use href="#i-x-logo"/></svg>@val_iisc</a>
+              <a href="https://www.linkedin.com/company/video-analytics-lab/" target="_blank" rel="noopener noreferrer"><svg class="icon icon-brand" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+              <a href="https://www.youtube.com/@VAL_IISc" target="_blank" rel="noopener noreferrer"><svg class="icon icon-brand" aria-hidden="true"><use href="#i-youtube"/></svg>YouTube</a>
+            </div>
+            <div>
+              <a href="http://cds.iisc.ac.in" target="_blank" rel="noopener noreferrer">CDS IISc</a>
+              <a href="https://www.iisc.ac.in/" target="_blank" rel="noopener noreferrer">IISc.ac.in</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Logos: data/site.js -->
+    <div class="sponsors" id="supporters">
+      <div class="sponsors-head"><p>Research generously supported by</p><span class="count" id="sponsor-count"></span></div>
+      <div class="sponsor-grid" id="sponsor-grid"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand"><img src="images/val_logo.png" alt="VAL"><p>Vision and AI Lab · Department of Computational and Data Sciences, IISc Bangalore</p></div>
+    <div class="footer-links">
+      <nav aria-label="Footer navigation">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#people">People</a>
+        <a href="#news">News</a>
+        <a href="original/index.html">Original Site</a>
+      </nav>
+      <div class="social">
+        <a href="https://twitter.com/val_iisc" target="_blank" rel="noopener noreferrer" aria-label="Vision and AI Lab on X"><svg class="icon icon-brand" aria-hidden="true"><use href="#i-x-logo"/></svg></a>
+        <a href="https://www.linkedin.com/company/video-analytics-lab/" target="_blank" rel="noopener noreferrer" aria-label="Vision and AI Lab on LinkedIn"><svg class="icon icon-brand" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+        <a href="https://www.youtube.com/@VAL_IISc" target="_blank" rel="noopener noreferrer" aria-label="Vision and AI Lab on YouTube"><svg class="icon icon-brand" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Image viewer -->
+<dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+  <div class="dialog-bar"><span id="lb-title"></span><button class="icon-btn" type="button" data-close aria-label="Close full view"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <img id="lb-img" src="data:," alt="">
+  <div class="lightbox-nav" id="lb-nav">
+    <button id="lb-prev" type="button"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg>Previous</button>
+    <span class="count" id="lb-count"></span>
+    <button id="lb-next" type="button">Next<svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+  </div>
+</dialog>
+
+<!-- BibTeX -->
+<dialog class="cite" id="cite" aria-labelledby="cite-title">
+  <div class="cite-head"><div><p class="eyebrow">BibTeX Citation</p><h3 id="cite-title"></h3></div><button class="icon-btn" type="button" data-close aria-label="Close citation dialog"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <pre id="cite-text"></pre>
+  <div class="cite-actions"><button class="plain" type="button" data-close>Close</button><button class="btn btn-small btn-crimson" id="cite-copy" type="button"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copy BibTeX</button></div>
+</dialog>
+
+<script src="data/site.js"></script>
+<script src="data/publications.js"></script>
+<script src="data/publications-more.js"></script>
+<script src="data/people.js"></script>
+<script src="data/news.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
