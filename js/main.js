@@ -5,7 +5,7 @@
   var V = window.VAL;
   var $ = function (id) { return document.getElementById(id); };
   var NEWS_SHOWN = 8;    // news items visible before "More news"
-  var LATEST_SHOWN = 4;  // newest news items under the lab description
+  var LATEST_SHOWN = 5;  // newest news items under the lab description
   var PHOTO_SECONDS = 2; // time each group photo stays before the next slides in
   var PRESS_SHOWN = 9;   // press items visible before "More press coverage"
 

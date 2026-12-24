@@ -1,10 +1,15 @@
-/* NEWS - newest first. The page shows the newest 4 at the top and 8 in the News section; the rest open with "More news".
+/* NEWS - newest first. The page shows the newest 5 at the top and 8 in the News section; the rest open with "More news".
    To add news, copy an entry to the top and edit it.
    category: "papers" | "awards" | "service" | "other"   (drives the filter tabs)
    Optional: highlight (red label), link + linkLabel. text may contain simple HTML links. */
 window.VAL = window.VAL || {};
 
 VAL.news = [
+  {
+    date: "Dec 19, 2026",
+    category: "awards",
+    text: "Prof. R. Venkatesh Babu awarded the Prof. V. Rajaraman Chair Professorship at IISc.",
+  },
   {
     date: "Dec 7, 2026",
     category: "papers",
