@@ -455,7 +455,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .footer-brand img { height: 1.25rem; width: auto; opacity: .85; }
 .footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; }
 .footer-links nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
-.footer-links nav a:hover { color: var(--ink); }
+.footer-links nav a:hover, .footer-links nav button:hover { color: var(--ink); }
+
+/* Visitor statistics notice */
+.consent { position: fixed; z-index: 60; right: 1rem; bottom: 1rem; left: 1rem; max-width: 26rem; margin-left: auto; border: 1px solid var(--rule-dark); border-radius: 0.5rem; padding: 1rem 1.25rem; background: #fff; box-shadow: 0 10px 25px -5px rgba(28, 25, 23, .15); font-size: 0.8125rem; line-height: 1.5; }
+.consent[hidden] { display: none; }
+.consent div { display: flex; gap: 0.75rem; margin-top: 0.875rem; }
+.consent .btn { flex: 1; justify-content: center; }
 
 /* ---------- Dialogs ---------- */
 dialog { margin: auto; border: 0; padding: 0; color: var(--ink); }

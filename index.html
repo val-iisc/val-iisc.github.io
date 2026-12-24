@@ -29,6 +29,7 @@
      data/site.js               group photos, venue scorecard, topic cloud, sponsors
      index.html (this file)     all other text
      css/style.css              colours, fonts and layout
+     js/analytics.js            visitor statistics (Google Analytics)
      original/                  the previous website, unchanged
      ===================================================================== -->
 
@@ -477,6 +478,7 @@
         <a href="#people">People</a>
         <a href="#news">News</a>
         <a href="original/index.html">Original Site</a>
+        <button type="button" id="privacy-open">Privacy</button>
       </nav>
       <div class="social">
         <a href="https://twitter.com/val_iisc" target="_blank" rel="noopener noreferrer" aria-label="Vision and AI Lab on X"><svg class="icon icon-brand" aria-hidden="true"><use href="#i-x-logo"/></svg></a>
@@ -486,6 +488,12 @@
     </div>
   </div>
 </footer>
+
+<!-- Visitor statistics notice: js/analytics.js -->
+<div class="consent" id="consent" role="region" aria-label="Visitor statistics" hidden>
+  <p>May we use Google Analytics to see which countries and cities our visitors come from? It sets cookies and sends visit data to Google. We do not use it for advertising.</p>
+  <div><button type="button" class="btn btn-small" id="consent-no">Decline</button><button type="button" class="btn btn-small" id="consent-yes">Accept</button></div>
+</div>
 
 <!-- Image viewer -->
 <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
@@ -511,5 +519,6 @@
 <script src="data/people.js"></script>
 <script src="data/news.js"></script>
 <script src="js/main.js"></script>
+<script src="js/analytics.js"></script>
 </body>
 </html>
