@@ -21,10 +21,10 @@
 
   /* Marks one button in a group as selected */
   function select(group, button) {
-    group.querySelectorAll('button').forEach(function (b) {
+    group.querySelectorAll('button, a').forEach(function (b) {
       var on = b === button;
       b.classList.toggle('on', on);
-      b.setAttribute('aria-pressed', on);
+      if (b.tagName === 'BUTTON') b.setAttribute('aria-pressed', on);
     });
   }
   /* Button that shows or hides the element named in aria-controls.
@@ -184,7 +184,7 @@
   }).join('');
   var exhibitTab = $('exhibit-tabs').firstElementChild;
   $('exhibit-tabs').addEventListener('click', function (e) {
-    var b = e.target.closest('button');
+    var b = e.target.closest('button, a');
     if (!b) return;
     exhibitTab = b;
     select(this, b);
