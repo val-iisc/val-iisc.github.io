@@ -515,7 +515,7 @@ dialog::backdrop { background: rgba(28, 25, 23, .82); -webkit-backdrop-filter: b
   .section-head .title, .research-intro .title { font-size: 2.25rem; }
   .hero { padding: 4rem 0; }
   .hero-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
-  .metrics { margin-top: 4rem; grid-template-columns: repeat(4, 1fr); column-gap: 2.5rem; }
+  .metrics { margin-top: 4rem; grid-template-columns: repeat(3, 1fr); gap: 2rem 2.5rem; }
   .metrics dt { font-size: 1.75rem; }
   .recognition { padding: 5rem 0; }
   .recognition-grid { grid-template-columns: 5fr 7fr; }
