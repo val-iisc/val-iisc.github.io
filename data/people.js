@@ -79,6 +79,7 @@ VAL.phd = [
     name: "Rohan Kumar Mishra",
     role: "Ph.D. Scholar",
     period: "Since Aug. 2026",
+    photo: "images/people/rohan.jpg",
     initials: "RM",
     url: "https://www.linkedin.com/in/rohan-kumar-mishra-996b911bb/",
   },
