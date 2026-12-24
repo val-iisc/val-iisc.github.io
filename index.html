@@ -66,20 +66,20 @@
   <div class="wrap header-bar">
     <a class="brand" href="#top" aria-label="Vision and AI Lab home"><img src="images/val_logo.png" alt="VAL — Vision and AI Lab"></a>
     <nav class="nav" aria-label="Primary navigation">
+      <a href="#news">News</a>
       <a href="#research">Research</a>
       <a href="#publications">Publications</a>
       <a href="#people">People</a>
-      <a href="#news">News</a>
       <a href="#join">Openings</a>
     </nav>
     <a class="btn btn-small btn-crimson header-contact" href="#contact">Contact</a>
     <button class="menu-btn" id="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
   </div>
   <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+    <a href="#news">News</a>
     <a href="#research">Research</a>
     <a href="#publications">Publications</a>
     <a href="#people">People</a>
-    <a href="#news">News</a>
     <a href="#join">Openings</a>
     <a class="btn btn-crimson" href="#contact">Contact</a>
   </nav>
@@ -148,6 +148,31 @@
       <div><dt>3×</dt><dd>Sir Vithal N Chandavarkar Memorial Medal</dd><dd>IISc</dd></div>
       <div><dt>3×</dt><dd>Google PhD Fellowship</dd><dd>Sravanti, Jogendra and Priyam</dd></div>
     </dl>
+  </div>
+</section>
+
+<!-- ============================ NEWS & PRESS ============================
+     Entries: data/news.js -->
+<section class="section section-white" id="news">
+  <div class="wrap news-grid">
+    <div>
+      <div class="news-head">
+        <div><p class="eyebrow">Lab Chronicle</p><h2 class="title">News &amp; milestones</h2></div>
+        <div class="tabs" id="news-tabs" role="group" aria-label="Filter lab news">
+          <button type="button" class="on" data-cat="all" aria-pressed="true">All Updates</button>
+          <button type="button" data-cat="papers" aria-pressed="false">Papers</button>
+          <button type="button" data-cat="awards" aria-pressed="false">Awards &amp; Honors</button>
+          <button type="button" data-cat="service" aria-pressed="false">Community Service</button>
+        </div>
+      </div>
+      <ol id="news-list"></ol>
+      <div class="more-row"><button class="more-btn" id="news-more" type="button" aria-expanded="false" aria-controls="news-list"><span>More news</span><svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></div>
+    </div>
+    <div class="press" id="press">
+      <div class="news-head"><div><p class="eyebrow">Media &amp; Public Impact</p><h2 class="title">Press coverage</h2></div></div>
+      <ul id="press-list"></ul>
+      <div class="more-row"><button class="more-btn" id="press-more" type="button" aria-expanded="false" aria-controls="press-list"><span>More press coverage</span><svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></div>
+    </div>
   </div>
 </section>
 
@@ -382,31 +407,6 @@
   </div>
 </section>
 
-<!-- ============================ NEWS & PRESS ============================
-     Entries: data/news.js -->
-<section class="section section-white" id="news">
-  <div class="wrap news-grid">
-    <div>
-      <div class="news-head">
-        <div><p class="eyebrow">Lab Chronicle</p><h2 class="title">News &amp; milestones</h2></div>
-        <div class="tabs" id="news-tabs" role="group" aria-label="Filter lab news">
-          <button type="button" class="on" data-cat="all" aria-pressed="true">All Updates</button>
-          <button type="button" data-cat="papers" aria-pressed="false">Papers</button>
-          <button type="button" data-cat="awards" aria-pressed="false">Awards &amp; Honors</button>
-          <button type="button" data-cat="service" aria-pressed="false">Community Service</button>
-        </div>
-      </div>
-      <ol id="news-list"></ol>
-      <div class="more-row"><button class="more-btn" id="news-more" type="button" aria-expanded="false" aria-controls="news-list"><span>More news</span><svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></div>
-    </div>
-    <div class="press" id="press">
-      <div class="news-head"><div><p class="eyebrow">Media &amp; Public Impact</p><h2 class="title">Press coverage</h2></div></div>
-      <ul id="press-list"></ul>
-      <div class="more-row"><button class="more-btn" id="press-more" type="button" aria-expanded="false" aria-controls="press-list"><span>More press coverage</span><svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></div>
-    </div>
-  </div>
-</section>
-
 <!-- ============================ JOIN & CONTACT ============================ -->
 <section class="section section-stone join" id="join">
   <div class="wrap">
@@ -473,10 +473,10 @@
     <div class="footer-brand"><img src="images/val_logo.png" alt="VAL"><p>Vision and AI Lab · <a class="org" href="https://cds.iisc.ac.in/" target="_blank" rel="noopener noreferrer">Department of Computational and Data Sciences</a>, <a class="org" href="https://www.iisc.ac.in/" target="_blank" rel="noopener noreferrer">IISc Bangalore</a></p></div>
     <div class="footer-links">
       <nav aria-label="Footer navigation">
+        <a href="#news">News</a>
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
         <a href="#people">People</a>
-        <a href="#news">News</a>
         <a href="original/index.html">Original Site</a>
         <button type="button" id="privacy-open">Privacy</button>
       </nav>

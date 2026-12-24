@@ -4,9 +4,9 @@
   'use strict';
   var V = window.VAL;
   var $ = function (id) { return document.getElementById(id); };
-  var NEWS_SHOWN = 8;    // news items visible before "More news"
+  var NEWS_SHOWN = 5;    // news items visible before "More news"
   var PHOTO_SECONDS = 2; // time each group photo stays before the next slides in
-  var PRESS_SHOWN = 9;   // press items visible before "More press coverage"
+  var PRESS_SHOWN = 4;   // press items visible before "More press coverage"
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
