@@ -21,10 +21,10 @@
 
   /* Marks one button in a group as selected */
   function select(group, button) {
-    group.querySelectorAll('button, a').forEach(function (b) {
+    group.querySelectorAll('button').forEach(function (b) {
       var on = b === button;
       b.classList.toggle('on', on);
-      if (b.tagName === 'BUTTON') b.setAttribute('aria-pressed', on);
+      b.setAttribute('aria-pressed', on);
     });
   }
   /* Button that shows or hides the element named in aria-controls.
@@ -184,17 +184,26 @@
   }).join('');
   var exhibitTab = $('exhibit-tabs').firstElementChild;
   $('exhibit-tabs').addEventListener('click', function (e) {
-    var b = e.target.closest('button, a');
+    var b = e.target.closest('button');
     if (!b) return;
     exhibitTab = b;
     select(this, b);
     $('exhibit-img').src = b.dataset.img;
     $('exhibit-img').alt = b.dataset.alt;
     $('exhibit-caption').textContent = b.dataset.caption;
-    $('exhibit-open').classList.toggle('padded', 'padded' in b.dataset);
+    var open = $('exhibit-open');
+    open.classList.toggle('padded', 'padded' in b.dataset);
+    open.href = b.dataset.url || b.dataset.img;
+    open.target = b.dataset.url ? '_blank' : '';
+    open.rel = b.dataset.url ? 'noopener noreferrer' : '';
+    open.title = b.dataset.url ? 'Open ' + new URL(b.dataset.url).hostname + ' in a new tab' : 'Enlarge image';
   });
   function enlargeExhibit() { openLightbox(esc(exhibitTab.dataset.title), exhibitTab.dataset.img, exhibitTab.dataset.alt, false); }
-  $('exhibit-open').addEventListener('click', enlargeExhibit);
+  $('exhibit-open').addEventListener('click', function (e) {
+    if (exhibitTab.dataset.url) return; // follow the link
+    e.preventDefault();
+    enlargeExhibit();
+  });
   $('exhibit-full').addEventListener('click', enlargeExhibit);
 
   /* ---------- Publications ---------- */
