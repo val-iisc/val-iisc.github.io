@@ -189,7 +189,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   position: relative; flex: 1; aspect-ratio: 16 / 10; width: 100%; overflow: hidden;
   border: 1px solid var(--rule); border-radius: 0.5rem; background: var(--limestone);
 }
-.photo-open { position: absolute; inset: 0; width: 100%; height: 100%; }
+.photo-open { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; }
+.photo-open .leaving { position: absolute; inset: 0; }
 .photo-open img { width: 100%; height: 100%; object-fit: contain; transition: transform .3s; }
 .photo-open:hover img { transform: scale(1.01); }
 .photo-open:focus-visible { outline-offset: -2px; }

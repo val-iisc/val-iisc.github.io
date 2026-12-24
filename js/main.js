@@ -5,6 +5,7 @@
   var V = window.VAL;
   var $ = function (id) { return document.getElementById(id); };
   var NEWS_SHOWN = 8;    // news items visible before "More news"
+  var PHOTO_SECONDS = 2; // time each group photo stays before the next slides in
   var PRESS_SHOWN = 9;   // press items visible before "More press coverage"
 
   function esc(s) {
@@ -80,9 +81,25 @@
   years.innerHTML = V.groupPhotos.map(function (p, i) {
     return '<button type="button" data-i="' + i + '">' + esc(p.year) + '</button>';
   }).join('');
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function slide(img, direction) {
+    // The old photo moves out on one side while the new one moves in from the other
+    var frame = $('photo-open'), left = frame.querySelector('.leaving');
+    if (left) left.remove();
+    if (calm.matches || !img.animate) return;
+    var old = img.cloneNode();
+    old.removeAttribute('id');
+    old.alt = '';
+    old.className = 'leaving';
+    frame.appendChild(old);
+    var timing = { duration: 600, easing: 'ease-in-out' };
+    img.animate([{ transform: 'translateX(' + direction * 100 + '%)' }, { transform: 'none' }], timing);
+    old.animate([{ transform: 'none' }, { transform: 'translateX(' + direction * -100 + '%)' }], timing).onfinish = function () { old.remove(); };
+  }
   function showPhoto(i) {
-    var n = V.groupPhotos.length;
-    photo = (i + n) % n;
+    var n = V.groupPhotos.length, next = (i + n) % n;
+    if (next !== photo) slide($('photo-img'), i > photo ? 1 : -1);
+    photo = next;
     var p = V.groupPhotos[photo];
     $('photo-img').src = p.image;
     $('photo-img').alt = p.alt;
@@ -109,6 +126,27 @@
     if (e.key === 'ArrowRight') showPhoto(photo + 1);
   });
   showPhoto(photo);
+
+  /* Automatic slideshow. It waits while the mouse or keyboard focus is on the photo,
+     while a photo is enlarged, and while the photos are not on screen. */
+  var viewer = $('view-photos'), photoTimer, onScreen = true;
+  function restartSlideshow() {
+    clearInterval(photoTimer);
+    if (calm.matches) return;
+    photoTimer = setInterval(function () {
+      if (document.hidden || !onScreen || viewer.hidden || $('lightbox').open || viewer.matches(':hover') || viewer.querySelector(':focus-visible')) return;
+      showPhoto(photo + 1);
+    }, PHOTO_SECONDS * 1000);
+  }
+  viewer.addEventListener('click', restartSlideshow);
+  viewer.addEventListener('mouseleave', restartSlideshow);
+  if (window.IntersectionObserver) new IntersectionObserver(function (e) { onScreen = e[e.length - 1].isIntersecting; }).observe(viewer);
+  window.addEventListener('load', function () {
+    // Load every photo first, so that no slide comes in blank
+    Promise.all(V.groupPhotos.map(function (p) {
+      return new Promise(function (done) { var im = new Image(); im.onload = im.onerror = done; im.src = p.image; });
+    })).then(restartSlideshow);
+  });
 
   $('showcase-tabs').addEventListener('click', function (e) {
     var b = e.target.closest('button');
