@@ -4,9 +4,10 @@
   'use strict';
   var V = window.VAL;
   var $ = function (id) { return document.getElementById(id); };
-  var NEWS_SHOWN = 5;    // news items visible before "More news"
+  var NEWS_SHOWN = 8;    // news items visible before "More news"
+  var LATEST_SHOWN = 4;  // newest news items under the lab description
   var PHOTO_SECONDS = 2; // time each group photo stays before the next slides in
-  var PRESS_SHOWN = 4;   // press items visible before "More press coverage"
+  var PRESS_SHOWN = 9;   // press items visible before "More press coverage"
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
@@ -375,13 +376,15 @@
 
   /* ---------- News and press ---------- */
   var newsCat = 'all', newsOpen = false, pressOpen = false;
+  function newsItem(n) {
+    // n.text is not escaped, so that entries can contain links
+    return '<li class="news-item"><time>' + esc(n.date) + '</time><div>' + (n.highlight ? '<b>' + esc(n.highlight) + ' ·</b>' : '') + n.text +
+      (n.link ? '<a class="news-link" ' + newTab(n.link) + '>' + esc(n.linkLabel || 'Read more') + icon('external') + '</a>' : '') + '</div></li>';
+  }
+  $('latest-news').innerHTML = V.news.slice(0, LATEST_SHOWN).map(newsItem).join('');
   function renderNews() {
     var list = V.news.filter(function (n) { return newsCat === 'all' || n.category === newsCat; });
-    $('news-list').innerHTML = (newsOpen ? list : list.slice(0, NEWS_SHOWN)).map(function (n) {
-      // n.text is not escaped, so that entries can contain links
-      return '<li class="news-item"><time>' + esc(n.date) + '</time><div>' + (n.highlight ? '<b>' + esc(n.highlight) + ' ·</b>' : '') + n.text +
-        (n.link ? '<a class="news-link" ' + newTab(n.link) + '>' + esc(n.linkLabel || 'Read more') + icon('external') + '</a>' : '') + '</div></li>';
-    }).join('');
+    $('news-list').innerHTML = (newsOpen ? list : list.slice(0, NEWS_SHOWN)).map(newsItem).join('');
     var btn = $('news-more');
     btn.hidden = list.length <= NEWS_SHOWN;
     btn.setAttribute('aria-expanded', newsOpen);

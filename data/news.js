@@ -1,4 +1,4 @@
-/* NEWS - newest first. The page shows the first 5; the rest open with "More news".
+/* NEWS - newest first. The page shows the newest 4 at the top and 8 in the News section; the rest open with "More news".
    To add news, copy an entry to the top and edit it.
    category: "papers" | "awards" | "service" | "other"   (drives the filter tabs)
    Optional: highlight (red label), link + linkLabel. text may contain simple HTML links. */
@@ -930,7 +930,7 @@ VAL.news = [
   },
 ];
 
-/* PRESS COVERAGE - newest first. The page shows the first 4; the rest open with "More press coverage". */
+/* PRESS COVERAGE - newest first. The page shows the first 9; the rest open with "More press coverage". */
 VAL.press = [
   {
     date: "Jun 21, 2026",
