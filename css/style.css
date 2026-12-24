@@ -81,6 +81,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   transition: color .15s, text-decoration-color .15s;
 }
 .link:hover { text-decoration-color: var(--crimson); }
+/* Department and IISc names */
+.org { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+.org:hover { color: var(--crimson); text-decoration-color: var(--crimson); }
 .link .icon { display: inline-block; width: 0.75rem; height: 0.75rem; margin-left: 0.25rem; }
 
 .btn {
