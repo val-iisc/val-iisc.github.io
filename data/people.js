@@ -103,7 +103,6 @@ VAL.assistants = [
   { name: "Mohana Singh", role: "MS, IIT Mandi", period: "Since Nov. 2024", url: "https://www.linkedin.com/in/mohanasingh94/" },
   { name: "Naveen Chandra", role: "M.Tech, IIT Kanpur", period: "Since Feb. 2025", url: "https://www.linkedin.com/in/naveen-chandra-r-7230aa192/" },
   { name: "Shivam Tripathi", role: "MS, IIT Kanpur", period: "Since Apr. 2025", url: "https://www.linkedin.com/in/shivamtripathi28/" },
-  { name: "Sreehari Iyer", role: "M.Tech, IIT Madras", period: "Since Jan. 2026", url: "https://www.linkedin.com/in/iyersreehari/" },
   { name: "Varsha Achuthan", role: "B.Tech, PES", period: "Feb. 2026", url: "https://www.linkedin.com/in/varsha-achuthan-751b761aa/" },
   { name: "Prashant Tandon", role: "B.Tech, IIT Jodhpur", period: "Since Jul. 2026", url: "https://www.linkedin.com/in/prashant-tandon-4a7678249/" },
   { name: "Pradhaan S Bhat", role: "PES · KIAC Predoc Fellow", period: "Since Jun. 2026", url: "https://www.linkedin.com/in/pradhaan-s-bhat/" },
@@ -116,8 +115,6 @@ VAL.interns = [
   { name: "Abhishek Saha", role: "IIT Kharagpur", period: "Since May 2026", url: "https://www.linkedin.com/in/abhishek-saha-2531aa287/" },
   { name: "Sahasvat Rajkumar", role: "IIT Tirupati", period: "Since May 2026", url: "https://www.linkedin.com/in/sahasvat/" },
   { name: "Divyenth Ananth", role: "IIT Tirupati", period: "Since May 2026", url: "https://www.linkedin.com/in/divyenth-ananth-68b581322/" },
-  { name: "Hemanth M", role: "IIT Madras", period: "Since May 2026", url: "https://www.linkedin.com/in/hemanth-m-ee24/" },
-  { name: "Shaurya Pavan", role: "IIT Madras", period: "Since May 2026", url: "https://www.linkedin.com/in/shaurya-pavan-a63251242/" },
 ];
 
 VAL.phdAlumni = [
@@ -247,6 +244,7 @@ VAL.mtechAlumni = [
 ];
 
 VAL.pastMembers = [
+  { name: "Sreehari Iyer", info: "M.Tech, IIT Madras, Joined Jan. 2026", url: "https://www.linkedin.com/in/iyersreehari/" },
   { name: "Aditya Sahdev", info: "BTech, IITD, Aug. 2023 – Jul. 2026", now: "ML Engineer, Sarvam", url: "https://www.linkedin.com/in/aditya-sahdev-82945a146/" },
   { name: "Pranav Vignesh", info: "BTech, IIT Kharagpur, May. 2025 – May. 2026", url: "https://www.linkedin.com/in/pranav-vignesh-770798223/" },
   { name: "Vaibhav Agarwal", info: "IIIT-Hyderabad, May 2024 – May 2026", now: "PreDoc, CISPA", url: "https://www.linkedin.com/in/vaibhav-agrawal-5730b320b/" },
@@ -312,6 +310,8 @@ VAL.pastMembers = [
 ];
 
 VAL.pastInterns = [
+  { name: "Hemanth M", info: "IIT Madras, Joined May 2026", url: "https://www.linkedin.com/in/hemanth-m-ee24/" },
+  { name: "Shaurya Pavan", info: "IIT Madras, Joined May 2026", url: "https://www.linkedin.com/in/shaurya-pavan-a63251242/" },
   { name: "Pradhaan S Bhat", info: "PES, May 2024 – Jun 2026", url: "https://www.linkedin.com/in/pradhaan-s-bhat/" },
   { name: "Sabariswaran Mani", info: "IIT-KGP, May. 2023 – Mar. 25", url: "https://www.linkedin.com/in/sabariswaran-mani-48b8b522a/" },
   { name: "Amit Mundur", info: "MSRIT, May 2024 – Mar. 25", url: "https://www.linkedin.com/in/amithm3/" },
