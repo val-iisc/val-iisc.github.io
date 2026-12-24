@@ -1,5 +1,7 @@
 /* PEOPLE
    Photos go in images/people/ . Leave "photo" out to show initials instead.
+   url    the page their name links to (LinkedIn or own website). Leave it out for no link.
+   links  extra links shown under the name, e.g. links: { "Google Scholar": "https://..." }
    Move someone to alumni by cutting their entry and pasting it into the alumni list. */
 window.VAL = window.VAL || {};
 
@@ -11,6 +13,8 @@ VAL.phd = [
     fellowship: "PMRF Fellow · QIF Winner",
     photo: "images/people/abhipsa.jpg",
     initials: "AB",
+    url: "https://www.linkedin.com/in/abhipsa-basu-526ba0152/",
+    links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=tmn0akEAAAAJ" },
   },
   {
     name: "Rishubh Parihar",
@@ -19,6 +23,8 @@ VAL.phd = [
     fellowship: "PMRF Fellow · Satish Dhawan Award",
     photo: "images/people/rishubh.jpg",
     initials: "RP",
+    url: "https://www.linkedin.com/in/rishubh-parihar/",
+    links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=RaRoJFYAAAAJ" },
   },
   {
     name: "Ankit Dhiman",
@@ -27,6 +33,8 @@ VAL.phd = [
     fellowship: "ERP – Samsung",
     photo: "images/people/ankit.jpg",
     initials: "AD",
+    url: "https://www.linkedin.com/in/ankit-dhiman-46109a174/",
+    links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=vPKjfz0AAAAJ" },
   },
   {
     name: "Badrinath Singhal",
@@ -35,6 +43,8 @@ VAL.phd = [
     fellowship: "TCS PhD Fellow · 2× QIF Winner",
     photo: "images/people/badrinath.jpg",
     initials: "BS",
+    url: "https://badrinaths.github.io/",
+    links: { "DBLP": "https://dblp.org/pid/228/3063.html" },
   },
   {
     name: "Priyam Dey",
@@ -44,6 +54,8 @@ VAL.phd = [
     note: "Jointly with Prof. S. P. Arun (CNS)",
     photo: "images/people/priyam.jpg",
     initials: "PD",
+    url: "https://www.linkedin.com/in/priyam-dey33/?originalSubdomain=in",
+    links: { "Google Scholar": "https://scholar.google.com/citations?user=YMu3SJ8AAAAJ" },
   },
   {
     name: "Sambit Ghosh",
@@ -52,6 +64,7 @@ VAL.phd = [
     fellowship: "ERP – IBM",
     photo: "images/people/sambit.jpg",
     initials: "SG",
+    url: "https://www.linkedin.com/in/sambit-ghosh",
   },
   {
     name: "Harikrishna Metta",
@@ -60,49 +73,51 @@ VAL.phd = [
     note: "Jointly with Prof. Sriram Ganapathy (EE)",
     photo: "images/people/harikrishna.jpg",
     initials: "HM",
+    url: "https://www.linkedin.com/in/metta-harikrishna",
   },
   {
     name: "Rohan Kumar Mishra",
     role: "Ph.D. Scholar",
     period: "Since Aug. 2026",
     initials: "RM",
+    url: "https://www.linkedin.com/in/rohan-kumar-mishra-996b911bb/",
   },
 ];
 
 VAL.masters = [
-  { name: "Varun Varma Thozhiyoor", role: "M.Tech (Res)", period: "Since Aug. 2024" },
-  { name: "Karthik Dasaraju", role: "M.Tech (Res)", period: "Since Aug. 2025" },
-  { name: "Syed Danish", role: "M.Tech (Res) · QIF 2026", period: "Since Aug. 2025" },
-  { name: "Pavan Koushik", role: "M.Tech (Res)", period: "Since Aug. 2025" },
-  { name: "Rohit Doriya", role: "M.Tech (Res)", period: "Since Aug. 2025" },
-  { name: "Soham Gaonkar", role: "M.Tech (Res)", period: "Since Aug. 2026" },
-  { name: "P Sai Aditya", role: "M.Tech (AI)", period: "Aug. 2025 – Jun. 2027" },
-  { name: "Ayan Das", role: "M.Tech (AI)", period: "Aug. 2025 – Jun. 2027" },
-  { name: "Utsav Das", role: "M.Tech (AI)", period: "Aug. 2025 – Jun. 2027" },
-  { name: "Srihari K G", role: "M.Tech (AI)", period: "Aug. 2025 – Jun. 2027" },
-  { name: "Srijan Hansda", role: "B.Tech (Math & Computing)", period: "Since Aug. 2025" },
-  { name: "Ayush Raina", role: "B.Tech (Math & Computing)", period: "Since Aug. 2025" },
+  { name: "Varun Varma Thozhiyoor", role: "M.Tech (Res)", period: "Since Aug. 2024", url: "https://www.linkedin.com/in/varun-varma-thozhiyoor-a158aa269/" },
+  { name: "Karthik Dasaraju", role: "M.Tech (Res)", period: "Since Aug. 2025", url: "https://www.linkedin.com/in/karthik-dasaraju-040bb9235/" },
+  { name: "Syed Danish", role: "M.Tech (Res) · QIF 2026", period: "Since Aug. 2025", url: "https://www.linkedin.com/in/syed-danish-1769489a/" },
+  { name: "Pavan Koushik", role: "M.Tech (Res)", period: "Since Aug. 2025", url: "https://www.linkedin.com/in/pavan-koushik-3a5495246/" },
+  { name: "Rohit Doriya", role: "M.Tech (Res)", period: "Since Aug. 2025", url: "https://www.linkedin.com/in/rohit-doriya/" },
+  { name: "Soham Gaonkar", role: "M.Tech (Res)", period: "Since Aug. 2026", url: "https://soham-gaonkar.github.io/" },
+  { name: "P Sai Aditya", role: "M.Tech (AI)", period: "Aug. 2025 – Jun. 2027", url: "https://www.linkedin.com/in/sai-aditya-patkuri/" },
+  { name: "Ayan Das", role: "M.Tech (AI)", period: "Aug. 2025 – Jun. 2027", url: "https://www.linkedin.com/in/ayan-das-7ab915337/" },
+  { name: "Utsav Das", role: "M.Tech (AI)", period: "Aug. 2025 – Jun. 2027", url: "https://www.linkedin.com/in/utsav-das-161ab1282/" },
+  { name: "Srihari K G", role: "M.Tech (AI)", period: "Aug. 2025 – Jun. 2027", url: "https://www.linkedin.com/in/srihari-k-g-91931a1ab/" },
+  { name: "Srijan Hansda", role: "B.Tech (Math & Computing)", period: "Since Aug. 2025", url: "https://www.linkedin.com/in/sirjan-hansda-52226823a/" },
+  { name: "Ayush Raina", role: "B.Tech (Math & Computing)", period: "Since Aug. 2025", url: "https://www.linkedin.com/in/ayushrainaiisc/" },
 ];
 
 VAL.assistants = [
-  { name: "Mohana Singh", role: "MS, IIT Mandi", period: "Since Nov. 2024" },
-  { name: "Naveen Chandra", role: "M.Tech, IIT Kanpur", period: "Since Feb. 2025" },
-  { name: "Shivam Tripathi", role: "MS, IIT Kanpur", period: "Since Apr. 2025" },
-  { name: "Sreehari Iyer", role: "M.Tech, IIT Madras", period: "Since Jan. 2026" },
-  { name: "Varsha Achuthan", role: "B.Tech, PES", period: "Feb. 2026" },
-  { name: "Prashant Tandon", role: "B.Tech, IIT Jodhpur", period: "Since Jul. 2026" },
-  { name: "Pradhaan S Bhat", role: "PES · KIAC Predoc Fellow", period: "Since Jun. 2026" },
+  { name: "Mohana Singh", role: "MS, IIT Mandi", period: "Since Nov. 2024", url: "https://www.linkedin.com/in/mohanasingh94/" },
+  { name: "Naveen Chandra", role: "M.Tech, IIT Kanpur", period: "Since Feb. 2025", url: "https://www.linkedin.com/in/naveen-chandra-r-7230aa192/" },
+  { name: "Shivam Tripathi", role: "MS, IIT Kanpur", period: "Since Apr. 2025", url: "https://www.linkedin.com/in/shivamtripathi28/" },
+  { name: "Sreehari Iyer", role: "M.Tech, IIT Madras", period: "Since Jan. 2026", url: "https://www.linkedin.com/in/iyersreehari/" },
+  { name: "Varsha Achuthan", role: "B.Tech, PES", period: "Feb. 2026", url: "https://www.linkedin.com/in/varsha-achuthan-751b761aa/" },
+  { name: "Prashant Tandon", role: "B.Tech, IIT Jodhpur", period: "Since Jul. 2026", url: "https://www.linkedin.com/in/prashant-tandon-4a7678249/" },
+  { name: "Pradhaan S Bhat", role: "PES · KIAC Predoc Fellow", period: "Since Jun. 2026", url: "https://www.linkedin.com/in/pradhaan-s-bhat/" },
 ];
 
 VAL.interns = [
-  { name: "Lakshin Nagpal", role: "BITS-Pilani, Goa", period: "Since May 2025" },
-  { name: "Omkar Kashyap", role: "PES University", period: "Since Oct. 2025" },
-  { name: "Utsab Karan", role: "IIT Kharagpur", period: "Since May 2026" },
-  { name: "Abhishek Saha", role: "IIT Kharagpur", period: "Since May 2026" },
-  { name: "Sahasvat Rajkumar", role: "IIT Tirupati", period: "Since May 2026" },
-  { name: "Divyenth Ananth", role: "IIT Tirupati", period: "Since May 2026" },
-  { name: "Hemanth M", role: "IIT Madras", period: "Since May 2026" },
-  { name: "Shaurya Pavan", role: "IIT Madras", period: "Since May 2026" },
+  { name: "Lakshin Nagpal", role: "BITS-Pilani, Goa", period: "Since May 2025", url: "https://www.linkedin.com/in/lakshin-nagpal/" },
+  { name: "Omkar Kashyap", role: "PES University", period: "Since Oct. 2025", url: "https://www.linkedin.com/in/omkarkashyap/" },
+  { name: "Utsab Karan", role: "IIT Kharagpur", period: "Since May 2026", url: "https://www.linkedin.com/in/utsab-karan/" },
+  { name: "Abhishek Saha", role: "IIT Kharagpur", period: "Since May 2026", url: "https://www.linkedin.com/in/abhishek-saha-2531aa287/" },
+  { name: "Sahasvat Rajkumar", role: "IIT Tirupati", period: "Since May 2026", url: "https://www.linkedin.com/in/sahasvat/" },
+  { name: "Divyenth Ananth", role: "IIT Tirupati", period: "Since May 2026", url: "https://www.linkedin.com/in/divyenth-ananth-68b581322/" },
+  { name: "Hemanth M", role: "IIT Madras", period: "Since May 2026", url: "https://www.linkedin.com/in/hemanth-m-ee24/" },
+  { name: "Shaurya Pavan", role: "IIT Madras", period: "Since May 2026", url: "https://www.linkedin.com/in/shaurya-pavan-a63251242/" },
 ];
 
 VAL.phdAlumni = [
@@ -113,6 +128,8 @@ VAL.phdAlumni = [
     affiliation: "Research Scientist, Adobe Research, Bangalore",
     photo: "images/people/harsh.jpg",
     initials: "HR",
+    url: "https://www.linkedin.com/in/harsh-rangwani/",
+    links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=OQK0WREAAAAJ" },
   },
   {
     name: "Dr. Sravanti Addepalli",
@@ -121,6 +138,8 @@ VAL.phdAlumni = [
     affiliation: "Research Scientist, Google DeepMind, Bangalore",
     photo: "images/people/sravanti.jpg",
     initials: "SA",
+    url: "https://www.linkedin.com/in/sravanti-addepalli/",
+    links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=MOO12i0AAAAJ" },
   },
   {
     name: "Dr. Jogendra Nath Kundu",
@@ -129,6 +148,8 @@ VAL.phdAlumni = [
     affiliation: "Research Scientist, Reality Labs Research, Meta, USA",
     photo: "images/people/jogendra.jpg",
     initials: "JK",
+    url: "https://sites.google.com/view/jogendra/",
+    links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=Xa44GDEAAAAJ" },
   },
   {
     name: "Dr. Ram Prabhakar K.",
@@ -136,6 +157,8 @@ VAL.phdAlumni = [
     affiliation: "Assistant Professor, IIT Madras, Chennai",
     photo: "images/people/ram_prabhakar.jpg",
     initials: "RP",
+    url: "https://sites.google.com/view/kramprabhakar/",
+    links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=gBhmvr8AAAAJ" },
   },
   {
     name: "Dr. Deepak Babu Sam",
@@ -143,6 +166,8 @@ VAL.phdAlumni = [
     affiliation: "Qualcomm Research",
     photo: "images/people/deepak_babu.jpg",
     initials: "DB",
+    url: "https://dblp.uni-trier.de/pers/hd/s/Sam:Deepak_Babu",
+    links: { "Semantic Scholar": "https://www.semanticscholar.org/author/Deepak-Babu-Sam/21702470" },
   },
   {
     name: "Dr. Konda Reddy Mopuri",
@@ -151,6 +176,8 @@ VAL.phdAlumni = [
     affiliation: "Assistant Professor, IIT Hyderabad",
     photo: "images/people/konda_reddy.jpg",
     initials: "KM",
+    url: "https://sites.google.com/site/kreddymopuri/",
+    links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=OCZ2vIYAAAAJ" },
   },
   {
     name: "Dr. Ravi Kiran S.",
@@ -159,24 +186,26 @@ VAL.phdAlumni = [
     affiliation: "Associate Professor, CVIT, IIIT Hyderabad",
     photo: "images/people/ravi_kiran.jpg",
     initials: "RK",
+    url: "https://ravika.github.io/",
+    links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=oLJTcXIAAAAJ" },
   },
 ];
 
 /* Always visible in the Alumni tab */
 VAL.mastersAlumni = [
-  { name: "Tejan Karmali", info: "M.Tech (Res) 2019–22", now: "Ph.D. Student, Stanford University", url: "https://tejank10.github.io" },
-  { name: "Navaneet K. L.", info: "M.Sc (Engg) 2016–19", now: "Ph.D. Student, UC Davis · NetApp Medal", url: "https://www.linkedin.com/in/navaneetkl/" },
-  { name: "Suraj Srinivas", info: "M.Sc (Engg) 2014–17", now: "Postdoctoral Fellow, Harvard University", url: "http://surajsrinivas.wordpress.com" },
-  { name: "Srinivas Kruthiventi", info: "M.Sc (Engg) 2013–16", now: "Senior Applied Scientist, Microsoft", url: "https://www.linkedin.com/in/srinivaskss/" },
-  { name: "Sovan Biswas", info: "M.Sc (Engg) 2011–14", now: "AI Research Scientist, Intel Labs, Germany", url: "https://sites.google.com/site/sovan1987" },
-  { name: "S. Avinash Ramakanth", info: "M.Sc 2011–14", now: "Founder, Bright Money, Bangalore", url: "https://www.linkedin.com/in/savinashr/" },
-  { name: "Nikita Prabhu", info: "M.Sc (Engg) 2013–16", now: "Applied Scientist, Amazon", url: "https://www.linkedin.com/in/nikitapprabhu/" },
-  { name: "Vivek B. S.", info: "M.Sc (Engg) 2016–19", now: "Researcher, TCS Research", url: "https://www.linkedin.com/in/vivekbsiisc" },
+  { name: "Tejan Karmali", info: "M.Tech (Res) 2019–22", now: "Ph.D. Student, Stanford University", url: "https://tejank10.github.io", links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=Ulsd7DkAAAAJ" } },
+  { name: "Navaneet K. L.", info: "M.Sc (Engg) 2016–19", now: "Ph.D. Student, UC Davis · NetApp Medal", url: "https://www.linkedin.com/in/navaneetkl/", links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=StwqUaoAAAAJ" } },
+  { name: "Suraj Srinivas", info: "M.Sc (Engg) 2014–17", now: "Postdoctoral Fellow, Harvard University", url: "http://surajsrinivas.wordpress.com", links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=J2JWgKgAAAAJ" } },
+  { name: "Srinivas Kruthiventi", info: "M.Sc (Engg) 2013–16", now: "Senior Applied Scientist, Microsoft", url: "https://www.linkedin.com/in/srinivaskss/", links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=Y-1l6M8AAAAJ" } },
+  { name: "Sovan Biswas", info: "M.Sc (Engg) 2011–14", now: "AI Research Scientist, Intel Labs, Germany", url: "https://sites.google.com/site/sovan1987", links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=owM3wxwAAAAJ" } },
+  { name: "S. Avinash Ramakanth", info: "M.Sc 2011–14", now: "Founder, Bright Money, Bangalore", url: "https://www.linkedin.com/in/savinashr/", links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=pX-XHtAAAAAJ" } },
+  { name: "Nikita Prabhu", info: "M.Sc (Engg) 2013–16", now: "Applied Scientist, Amazon", url: "https://www.linkedin.com/in/nikitapprabhu/", links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=C1vaYPMAAAAJ" } },
+  { name: "Vivek B. S.", info: "M.Sc (Engg) 2016–19", now: "Researcher, TCS Research", url: "https://www.linkedin.com/in/vivekbsiisc", links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=eXq117oAAAAJ" } },
 ];
 
 /* The lists below open with "More alumni" */
 VAL.mastersAlumniMore = [
-  { name: "Avishek Majumder", info: "M.Sc (Engg), Aug. 2015 – Jul. 2018", now: "Senior Data Scientist, Xccelerate", url: "https://www.linkedin.com/in/avishekmajumder/" },
+  { name: "Avishek Majumder", info: "M.Sc (Engg), Aug. 2015 – Jul. 2018", now: "Senior Data Scientist, Xccelerate", url: "https://www.linkedin.com/in/avishekmajumder/", links: { "Google Scholar": "https://scholar.google.co.in/citations?hl=en&user=PJLOGsoAAAAJ" } },
   { name: "Aakash Kumar Singh", info: "M.Tech (Res), Aug. 2023 – Jan. 2026", url: "https://www.linkedin.com/in/singhchan/" },
 ];
 
@@ -238,7 +267,7 @@ VAL.pastMembers = [
   { name: "Saswat Subhajyoti Mallick", info: "VIT, Mar. 2023 – Mar. 2024", now: "RA, CMU", url: "https://www.linkedin.com/in/saswat-subhajyoti-mallick-752307150/" },
   { name: "Anirudh Bansal", info: "DTU, Feb. 2023 – Aug. 2023", now: "MS(CS) student at University of Maryland", url: "https://www.linkedin.com/in/aniruddhbansal2000/" },
   { name: "Suvaansh Bhambri", info: "IIT Roorkee, Dec. 2020 – Dec. 2022", now: "ML Engineer, Adobe", url: "https://www.linkedin.com/in/suvaansh-bhambri-1784bab7/" },
-  { name: "Priyam Dey", info: "IIT Bhubaneswar, Feb. 2021 – Dec. 2022", now: "PhD student at VAL, IISc", url: "https://www.linkedin.com/in/priyam-dey33/" },
+  { name: "Priyam Dey", info: "IIT Bhubaneswar, Feb. 2021 – Dec. 2022", now: "PhD student at VAL, IISc", url: "https://www.linkedin.com/in/priyam-dey33/", links: { "Google Scholar": "https://scholar.google.com/citations?user=YMu3SJ8AAAAJ" } },
   { name: "Sunandini Sanyal", info: "Aug. 2020 – Jan 2023", now: "Lead Engineer, Adobe", award: "PMRF Fellow", url: "https://www.linkedin.com/in/sunandini-sanyal-058519115/" },
   { name: "Sumukh Aithal", info: "PES, Bangalore, Jun. 2020 – Jun 2022", now: "MS (Machine Learning) student at CMU", url: "https://in.linkedin.com/in/sumukh-aithal-9801b4189" },
   { name: "Akshay Kulkarni", info: "VNIT Nagpur, June. 2020 – July 2022", now: "PhD student at UC San Diego", url: "https://www.linkedin.com/in/akshaykvnit/" },
@@ -283,7 +312,7 @@ VAL.pastMembers = [
 ];
 
 VAL.pastInterns = [
-  { name: "Pradhaan S Bhat", info: "PES, May 2024 – Jun 2026" },
+  { name: "Pradhaan S Bhat", info: "PES, May 2024 – Jun 2026", url: "https://www.linkedin.com/in/pradhaan-s-bhat/" },
   { name: "Sabariswaran Mani", info: "IIT-KGP, May. 2023 – Mar. 25", url: "https://www.linkedin.com/in/sabariswaran-mani-48b8b522a/" },
   { name: "Amit Mundur", info: "MSRIT, May 2024 – Mar. 25", url: "https://www.linkedin.com/in/amithm3/" },
   { name: "Shreyas Jena", info: "IIT-KGP, May. 2024 – Aug. 24", url: "https://www.linkedin.com/in/shreyas-jena/" },
@@ -307,14 +336,14 @@ VAL.pastInterns = [
   { name: "Anush Kumar", info: "MIT Manipal" },
   { name: "Kunal Pratap Singh", info: "IIT Roorkee" },
   { name: "Sashank Kashyap", info: "IIT Roorkee" },
-  { name: "Naveen Venkat", info: "BITS Pilani, Jan., 2019" },
+  { name: "Naveen Venkat", info: "BITS Pilani, Jan., 2019", url: "http://naveenvenkat.com" },
   { name: "Rahul Chand", info: "BITS Pilani, Jan., 2019 – May 2019" },
   { name: "Jay Patravalli", info: "VIT, Sep. – Nov., 2018", url: "http://jaypatravali.github.io" },
-  { name: "Rahul Venkatesh", info: "RVCE, Jan – Jun., 2018" },
+  { name: "Rahul Venkatesh", info: "RVCE, Jan – Jun., 2018", url: "https://www.linkedin.com/in/rahul-venkatesh-64b27380/" },
   { name: "Mayank Agarwal", info: "BITS, Jan-Jun., 2018" },
   { name: "Kirnesh Nandan", info: "IIT-R, Jan-Apr., 2018" },
   { name: "Utsav Garg", info: "NTU, Singapore, Aug., 2016 – Jun 17", url: "http://utsavgarg.github.io/" },
-  { name: "Aditya Ganeshan", info: "IIT-R, Jan-Jun., 2017" },
+  { name: "Aditya Ganeshan", info: "IIT-R, Jan-Jun., 2017", url: "https://www.linkedin.com/in/aditya-ganeshan-68341bb9/" },
   { name: "Skand", info: "IIT, Ropar, Intern, 2017" },
   { name: "Srikar Y M", info: "IIT, Hyderabad, Intern, 2017" },
   { name: "Utkarsh Ojha", info: "MNNIT, Allahabad, Intern, 2017" },

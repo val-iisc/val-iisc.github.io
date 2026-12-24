@@ -315,22 +315,33 @@
   renderPubs();
 
   /* ---------- People ---------- */
+  // Name, linked when the person has a url, with an icon for LinkedIn or a website
+  function personName(p) {
+    if (!p.url) return esc(p.name);
+    return '<a ' + newTab(p.url) + '>' + esc(p.name) + icon(/linkedin\.com/.test(p.url) ? 'linkedin' : 'globe') + '</a>';
+  }
+  function personLinks(p) {
+    var names = Object.keys(p.links || {});
+    return names.length ? '<p class="p-links">' + names.map(function (n) {
+      return '<a ' + newTab(p.links[n]) + ' aria-label="' + esc(p.name + ' on ' + n) + '">' + esc(n) + icon('external') + '</a>';
+    }).join('') + '</p>' : '';
+  }
   function card(p) {
     return '<article class="card"><div class="avatar">' +
       (p.photo ? '<img src="' + esc(p.photo) + '" alt="' + esc(p.name) + '" loading="lazy">' : '<span aria-hidden="true">' + esc(p.initials) + '</span>') +
-      '</div><div><h4>' + esc(p.name) + '</h4><p>' + esc(p.role) + (p.period ? DOT + esc(p.period) : '') + '</p>' +
+      '</div><div><h4>' + personName(p) + '</h4><p>' + esc(p.role) + (p.period ? DOT + esc(p.period) : '') + '</p>' +
       (p.affiliation ? '<p class="affiliation">' + esc(p.affiliation) + '</p>' : '') +
       (p.fellowship ? '<p class="fellowship">' + esc(p.fellowship) + '</p>' : '') +
-      (p.note ? '<p class="note">' + esc(p.note) + '</p>' : '') + '</div></article>';
+      (p.note ? '<p class="note">' + esc(p.note) + '</p>' : '') + personLinks(p) + '</div></article>';
   }
   function listItem(p) {
-    return '<li><p class="p-name">' + esc(p.name) + '</p><p class="p-info">' + esc(p.role) + ' · ' + esc(p.period) + '</p></li>';
+    return '<li><p class="p-name">' + personName(p) + '</p><p class="p-info">' + esc(p.role) + ' · ' + esc(p.period) + '</p>' + personLinks(p) + '</li>';
   }
   function mini(p) {
-    return '<div><p class="p-name">' + (p.url ? '<a ' + newTab(p.url) + '>' + esc(p.name) + '</a>' : esc(p.name)) + '</p>' +
+    return '<div><p class="p-name">' + personName(p) + '</p>' +
       '<p class="p-info">' + esc(p.info) + '</p>' + (p.now ? '<p class="p-now">' + esc(p.now) + '</p>' : '') +
       (p.note ? '<p class="p-note">' + esc(p.note) + '</p>' : '') +
-      (p.award ? '<p class="p-award">' + esc(p.award) + '</p>' : '') + '</div>';
+      (p.award ? '<p class="p-award">' + esc(p.award) + '</p>' : '') + personLinks(p) + '</div>';
   }
   function fill(id, list, fn) { $(id).innerHTML = list.map(fn).join(''); }
   fill('phd', V.phd, card);
