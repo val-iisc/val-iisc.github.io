@@ -237,10 +237,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .cloud-caption { margin-top: 0.75rem; min-height: 1rem; font-family: var(--serif); font-size: 0.75rem; line-height: 1rem; font-style: italic; color: var(--ink-subtle); }
 .cloud-caption b { font-style: normal; font-weight: 500; color: var(--ink); }
 
-.metrics { margin-top: 3rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; border-top: 1px solid var(--rule); padding-top: 2rem; }
-.metrics dt { font-family: var(--mono); font-size: 1.5rem; line-height: 2rem; font-weight: 500; letter-spacing: -0.025em; font-variant-numeric: tabular-nums; }
-.metrics dd { margin-top: 0.25rem; font-size: 0.875rem; line-height: 1.25rem; font-weight: 500; }
-.metrics dd + dd { margin-top: 0.125rem; font-size: 0.75rem; line-height: 1rem; font-weight: 400; color: var(--ink-subtle); }
+/* Lab achievements, under the photos */
+.metrics { margin-top: 1.25rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
+.metrics dt { font-family: var(--mono); font-size: 1.25rem; line-height: 1.5rem; font-weight: 500; letter-spacing: -0.025em; font-variant-numeric: tabular-nums; color: var(--crimson); }
+.metrics dd { font-size: 0.8125rem; line-height: 1.0625rem; font-weight: 500; }
+.metrics dd + dd { margin-top: 0.125rem; font-size: 0.6875rem; line-height: 0.9375rem; font-weight: 400; color: var(--ink-subtle); }
 
 /* ---------- Recognition ---------- */
 .recognition { padding: 4rem 0; }
@@ -488,6 +489,7 @@ dialog::backdrop { background: rgba(28, 25, 23, .82); -webkit-backdrop-filter: b
 
 /* ---------- Larger screens ---------- */
 @media (min-width: 640px) {
+  .metrics { grid-template-columns: repeat(3, 1fr); }
   .photo-caption { flex-direction: row; align-items: center; justify-content: space-between; }
   .cloud-frame { padding: 2rem 1.75rem; }
   .cloud .s10 { font-size: 2.35rem; }
@@ -520,11 +522,11 @@ dialog::backdrop { background: rgba(28, 25, 23, .82); -webkit-backdrop-filter: b
   .section { padding: 6rem 0; }
   .section-head .title, .research-intro .title { font-size: 2.25rem; }
   .footer-links { flex-wrap: nowrap; flex-shrink: 0; }
-  .hero { padding: 2.5rem 0 4rem; }
+  .hero { padding: 2.5rem 0 3rem; }
   .showcase { align-self: start; }
   .hero-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
-  .metrics { margin-top: 4rem; grid-template-columns: repeat(3, 1fr); gap: 2rem 2.5rem; }
-  .metrics dt { font-size: 1.75rem; }
+  .photo-frame { aspect-ratio: 1.86; }
+  .metrics { margin-top: 0.75rem; padding-top: 0.75rem; gap: 0.625rem 1rem; }
   .recognition { padding: 5rem 0; }
   .recognition-grid { grid-template-columns: 5fr 7fr; }
   .pillars { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
