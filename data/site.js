@@ -110,4 +110,5 @@ VAL.sponsors = [
   { name: "Fujitsu", logo: "images/sponsors/fujitsu.png" },
   { name: "Capital One", logo: "images/sponsors/capital_one_logo.jpg" },
   { name: "Meesho", logo: "images/sponsors/meesho_logo.png" },
+  { name: "Apple", logo: "images/sponsors/apple.svg" },
 ];

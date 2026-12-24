@@ -519,6 +519,7 @@ dialog::backdrop { background: rgba(28, 25, 23, .82); -webkit-backdrop-filter: b
   .wrap { padding: 0 2rem; }
   .section { padding: 6rem 0; }
   .section-head .title, .research-intro .title { font-size: 2.25rem; }
+  .footer-links { flex-wrap: nowrap; flex-shrink: 0; }
   .hero { padding: 2.5rem 0 4rem; }
   .showcase { align-self: start; }
   .hero-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
